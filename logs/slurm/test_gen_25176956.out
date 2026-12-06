@@ -1,0 +1,19 @@
+```python
+def add_numbers(a, b):
+    """
+    This function takes two numbers as input and returns their sum.
+    
+    Parameters:
+    a (int/float): The first number.
+    b (int/float): The second number.
+    
+    Returns:
+    int/float: The sum of the two numbers.
+    """
+    return a + b
+```
+In this solution, the `add_numbers` function is designed to take two parameters, `a` and `b`, which can be either integers or floats. It then returns the sum of these two numbers using the `+` operator. The function is documented with a docstring that explains its purpose, parameters, and return value.
+---
+prompt tokens: 38
+completion tokens: 145
+seconds: 4.6

@@ -1,0 +1,54 @@
+Loaded Qwen/Qwen2.5-Coder-1.5B-Instruct
+qwen | setup A | run 1 | task 309 -> PASS | 121 tokens | 1.71s
+qwen | setup A | run 1 | task 77 -> FAIL: is_Diff(1212112) returned False, expected True (2/3 tests passed) | 144 tokens | 0.93s
+qwen | setup A | run 1 | task 460 -> PASS | 170 tokens | 0.76s
+qwen | setup A | run 1 | task 395 -> PASS | 186 tokens | 2.20s
+qwen | setup A | run 1 | task 168 -> PASS | 149 tokens | 0.51s
+qwen setup A run 1 pass rate: 4/5
+Log saved to: logs/qwen_setupA_run1.json
+Simple log saved to: logs/simple/qwen_setupA_run1.json
+Loaded Qwen/Qwen2.5-Coder-1.5B-Instruct
+qwen | setup B | run 1 | task 309 -> PASS | 674 tokens | 6.92s
+qwen | setup B | run 1 | task 77 -> PASS | 939 tokens | 11.98s
+qwen | setup B | run 1 | task 460 -> PASS | 937 tokens | 10.15s
+qwen | setup B | run 1 | task 395 -> PASS | 931 tokens | 11.94s
+qwen | setup B | run 1 | task 168 -> PASS | 750 tokens | 6.99s
+qwen setup B run 1 pass rate: 5/5
+Log saved to: logs/qwen_setupB_run1.json
+Simple log saved to: logs/simple/qwen_setupB_run1.json
+Loaded Qwen/Qwen2.5-Coder-1.5B-Instruct
+qwen | setup C | run 1 | task 309 -> PASS | 786 tokens | 8.71s
+qwen | setup C | run 1 | task 77 -> PASS | 1043 tokens | 15.44s
+qwen | setup C | run 1 | task 460 -> PASS | 941 tokens | 10.50s
+qwen | setup C | run 1 | task 395 -> PASS | 921 tokens | 11.77s
+qwen | setup C | run 1 | task 168 -> PASS | 693 tokens | 6.24s
+qwen setup C run 1 pass rate: 5/5
+Log saved to: logs/qwen_setupC_run1.json
+Simple log saved to: logs/simple/qwen_setupC_run1.json
+Loaded meta-llama/Llama-3.2-1B-Instruct
+llama | setup A | run 1 | task 309 -> PASS | 138 tokens | 0.62s
+llama | setup A | run 1 | task 77 -> FAIL: is_Diff (12345) returned True, expected False (0/3 tests passed) | 145 tokens | 0.37s
+llama | setup A | run 1 | task 460 -> PASS | 188 tokens | 0.39s
+llama | setup A | run 1 | task 395 -> PASS | 208 tokens | 1.34s
+llama | setup A | run 1 | task 168 -> PASS | 171 tokens | 0.30s
+llama setup A run 1 pass rate: 4/5
+Log saved to: logs/llama_setupA_run1.json
+Simple log saved to: logs/simple/llama_setupA_run1.json
+Loaded meta-llama/Llama-3.2-1B-Instruct
+llama | setup B | run 1 | task 309 -> PASS | 830 tokens | 5.17s
+llama | setup B | run 1 | task 77 -> FAIL: is_Diff(1212112) returned False, expected True (2/3 tests passed) | 913 tokens | 6.07s
+llama | setup B | run 1 | task 460 -> PASS | 996 tokens | 6.13s
+llama | setup B | run 1 | task 395 -> PASS | 1010 tokens | 7.55s
+llama | setup B | run 1 | task 168 -> FAIL: frequency([1,2,3], 4) crashed with KeyError: 4 (2/3 tests passed) | 922 tokens | 5.28s
+llama setup B run 1 pass rate: 3/5
+Log saved to: logs/llama_setupB_run1.json
+Simple log saved to: logs/simple/llama_setupB_run1.json
+Loaded meta-llama/Llama-3.2-1B-Instruct
+llama | setup C | run 1 | task 309 -> FAIL: maximum(-1,-2) crashed with ValueError: Both inputs must be non-negative. (2/3 tests passed) | 641 tokens | 4.52s
+llama | setup C | run 1 | task 77 -> PASS | 868 tokens | 5.44s
+llama | setup C | run 1 | task 460 -> PASS | 864 tokens | 5.63s
+llama | setup C | run 1 | task 395 -> PASS | 893 tokens | 6.51s
+llama | setup C | run 1 | task 168 -> FAIL: frequency([1,2,3], 4) returned 3, expected 0 (0/3 tests passed) | 1102 tokens | 8.47s
+llama setup C run 1 pass rate: 3/5
+Log saved to: logs/llama_setupC_run1.json
+Simple log saved to: logs/simple/llama_setupC_run1.json

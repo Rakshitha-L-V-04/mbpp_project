@@ -1,0 +1,802 @@
+[
+  {
+    "task_id": 309,
+    "function": "maximum",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 77,
+    "function": "is_Diff",
+    "result": "FAIL",
+    "tests_passed": "2/3",
+    "failed_test": "assert is_Diff(1212112) == True",
+    "why": "is_Diff(1212112) returned False, expected True (2/3 tests passed)"
+  },
+  {
+    "task_id": 460,
+    "function": "Extract",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 395,
+    "function": "first_non_repeating_character",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 168,
+    "function": "frequency",
+    "result": "FAIL",
+    "tests_passed": "2/3",
+    "failed_test": "assert frequency([1,2,3], 4) == 0",
+    "why": "frequency([1,2,3], 4) crashed with KeyError: 4 (2/3 tests passed)"
+  },
+  {
+    "task_id": 447,
+    "function": "cube_nums",
+    "result": "FAIL",
+    "tests_passed": "2/3",
+    "failed_test": "assert cube_nums([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])==[1, 8, 27, 64, 125, 216, 343, 512, 729, 1000]",
+    "why": "cube_nums([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) returned [1, 8, 27, 64, 125, 216, 343, 729, 1000], expected [1, 8, 27, 64, 125, 216, 343, 512, 729, 1000] (2/3 tests passed)"
+  },
+  {
+    "task_id": 473,
+    "function": "tuple_intersection",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert tuple_intersection([(3, 4), (5, 6), (9, 10), (4, 5)] , [(5, 4), (3, 4), (6, 5), (9, 11)]) == {(4, 5), (3, 4), (5, 6)}",
+    "why": "tuple_intersection([(3, 4), (5, 6), (9, 10), (4, 5)] , [(5, 4), (3, 4), (6, 5), (9, 11)]) returned {(3, 4)}, expected {(4, 5), (5, 6), (3, 4)} (0/3 tests passed)"
+  },
+  {
+    "task_id": 16,
+    "function": "text_lowercase_underscore",
+    "result": "FAIL",
+    "tests_passed": "2/3",
+    "failed_test": "assert text_lowercase_underscore(\"aab_cbbbc\")==(True)",
+    "why": "text_lowercase_underscore(\"aab_cbbbc\") returned False, expected True (2/3 tests passed)"
+  },
+  {
+    "task_id": 430,
+    "function": "parabola_directrix",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert parabola_directrix(5,3,2)==-198",
+    "why": "parabola_directrix(5,3,2) crashed with TypeError: parabola_directrix() missing 1 required positional argument: 'y2' (0/3 tests passed)"
+  },
+  {
+    "task_id": 91,
+    "function": "find_substring",
+    "result": "FAIL",
+    "tests_passed": "1/3",
+    "failed_test": "assert find_substring([\"red\", \"black\", \"white\", \"green\", \"orange\"],\"ack\")==True",
+    "why": "find_substring([\"red\", \"black\", \"white\", \"green\", \"orange\"],\"ack\") returned False, expected True (1/3 tests passed)"
+  },
+  {
+    "task_id": 165,
+    "function": "count_char_position",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert count_char_position(\"xbcefg\") == 2",
+    "why": "count_char_position(\"xbcefg\") returned 6, expected 2 (0/3 tests passed)"
+  },
+  {
+    "task_id": 104,
+    "function": "sort_sublists",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 99,
+    "function": "decimal_to_binary",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 135,
+    "function": "hexagonal_num",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert hexagonal_num(10) == 190",
+    "why": "hexagonal_num(10) returned 145, expected 190 (0/3 tests passed)"
+  },
+  {
+    "task_id": 399,
+    "function": "bitwise_xor",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 164,
+    "function": "are_equivalent",
+    "result": "FAIL",
+    "tests_passed": "2/3",
+    "failed_test": "assert are_equivalent(23, 47) == True",
+    "why": "are_equivalent(23, 47) returned False, expected True (2/3 tests passed)"
+  },
+  {
+    "task_id": 119,
+    "function": "search",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert search([1,1,2,2,3]) == 3",
+    "why": "search([1,1,2,2,3]) gave the wrong result (0/3 tests passed)"
+  },
+  {
+    "task_id": 141,
+    "function": "pancake_sort",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert pancake_sort([15, 79, 25, 38, 69]) == [15, 25, 38, 69, 79]",
+    "why": "pancake_sort([15, 79, 25, 38, 69]) returned [15, 69, 25, 38], expected [15, 25, 38, 69, 79] (0/3 tests passed)"
+  },
+  {
+    "task_id": 445,
+    "function": "index_multiplication",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert index_multiplication(((1, 3), (4, 5), (2, 9), (1, 10)),((6, 7), (3, 9), (1, 1), (7, 3)) ) == ((6, 21), (12, 45), (2, 9), (7, 30))",
+    "why": "index_multiplication(((1, 3), (4, 5), (2, 9), (1, 10)),((6, 7), (3, 9), (1, 1), (7, 3)) ) crashed with TypeError: can't multiply sequence by non-int of type 'tuple' (0/3 tests passed)"
+  },
+  {
+    "task_id": 306,
+    "function": "max_sum_increasing_subseq",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert max_sum_increasing_subseq([1, 101, 2, 3, 100, 4, 5 ], 7, 4, 6) == 11",
+    "why": "max_sum_increasing_subseq([1, 101, 2, 3, 100, 4, 5 ], 7, 4, 6) crashed with TypeError: max_sum_increasing_subseq() takes 3 positional arguments but 4 were given (0/3 tests passed)"
+  },
+  {
+    "task_id": 446,
+    "function": "count_Occurrence",
+    "result": "FAIL",
+    "tests_passed": "1/3",
+    "failed_test": "assert count_Occurrence(('a', 'a', 'c', 'b', 'd'),['a', 'b'] ) == 3",
+    "why": "count_Occurrence(('a', 'a', 'c', 'b', 'd'),['a', 'b'] ) returned 2, expected 3 (1/3 tests passed)"
+  },
+  {
+    "task_id": 452,
+    "function": "loss_amount",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert loss_amount(1500,1200)==0",
+    "why": "loss_amount(1500,1200) returned -300, expected 0 (0/3 tests passed)"
+  },
+  {
+    "task_id": 172,
+    "function": "count_occurance",
+    "result": "FAIL",
+    "tests_passed": "0/5",
+    "failed_test": "assert count_occurance(\"letstdlenstdporstd\") == 3",
+    "why": "count_occurance(\"letstdlenstdporstd\") crashed with TypeError: count_occurance() missing 1 required positional argument: 'substring' (0/5 tests passed)"
+  },
+  {
+    "task_id": 408,
+    "function": "k_smallest_pairs",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert k_smallest_pairs([1,3,7],[2,4,6],2)==[[1, 2], [1, 4]]",
+    "why": "k_smallest_pairs([1,3,7],[2,4,6],2) returned [(1, 2), (1, 4), (1, 6), (3, 2), (3, 4), (3, 6), (7, 6)], expected [[1, 2], [1, 4]] (0/3 tests passed)"
+  },
+  {
+    "task_id": 479,
+    "function": "first_Digit",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 478,
+    "function": "remove_lowercase",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert remove_lowercase(\"PYTHon\")==('PYTH')",
+    "why": "remove_lowercase(\"PYTHon\") crashed with AttributeError: 'int' object has no attribute 'islower' (0/3 tests passed)"
+  },
+  {
+    "task_id": 429,
+    "function": "and_tuples",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert and_tuples((10, 4, 6, 9), (5, 2, 3, 3)) == (0, 0, 2, 1)",
+    "why": "and_tuples((10, 4, 6, 9), (5, 2, 3, 3)) returned (50, 8, 18, 27), expected (0, 0, 2, 1) (0/3 tests passed)"
+  },
+  {
+    "task_id": 242,
+    "function": "count_charac",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 103,
+    "function": "eulerian_num",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert eulerian_num(3, 1) == 4",
+    "why": "eulerian_num(3, 1) returned 0, expected 4 (0/3 tests passed)"
+  },
+  {
+    "task_id": 468,
+    "function": "max_product",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert max_product([3, 100, 4, 5, 150, 6]) == 3000",
+    "why": "max_product([3, 100, 4, 5, 150, 6]) returned 13500000000, expected 3000 (0/3 tests passed)"
+  },
+  {
+    "task_id": 269,
+    "function": "ascii_value",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 264,
+    "function": "dog_age",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert dog_age(12)==61",
+    "why": "dog_age(12) returned 84, expected 61 (0/3 tests passed)"
+  },
+  {
+    "task_id": 404,
+    "function": "minimum",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 232,
+    "function": "larg_nnum",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 471,
+    "function": "find_remainder",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 475,
+    "function": "sort_counter",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert sort_counter({'Math':81, 'Physics':83, 'Chemistry':87})==[('Chemistry', 87), ('Physics', 83), ('Math', 81)]",
+    "why": "sort_counter({'Math':81, 'Physics':83, 'Chemistry':87}) returned {'Math': 81, 'Physics': 83, 'Chemistry': 87}, expected [('Chemistry', 87), ('Physics', 83), ('Math', 81)] (0/3 tests passed)"
+  },
+  {
+    "task_id": 129,
+    "function": "magic_square_test",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "(no test could run)",
+    "why": "no function named 'magic_square_test'; the model wrote ['is_magic_square']"
+  },
+  {
+    "task_id": 444,
+    "function": "trim_tuple",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert trim_tuple([(5, 3, 2, 1, 4), (3, 4, 9, 2, 1),(9, 1, 2, 3, 5), (4, 8, 2, 1, 7)], 2) == '[(2,), (9,), (2,), (2,)]'",
+    "why": "trim_tuple([(5, 3, 2, 1, 4), (3, 4, 9, 2, 1),(9, 1, 2, 3, 5), (4, 8, 2, 1, 7)], 2) returned [], expected '[(2,), (9,), (2,), (2,)]' (0/3 tests passed)"
+  },
+  {
+    "task_id": 171,
+    "function": "perimeter_pentagon",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert perimeter_pentagon(5) == 25",
+    "why": "perimeter_pentagon(5) returned 12, expected 25 (0/3 tests passed)"
+  },
+  {
+    "task_id": 409,
+    "function": "min_product_tuple",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert min_product_tuple([(2, 7), (2, 6), (1, 8), (4, 9)] )==8",
+    "why": "min_product_tuple([(2, 7), (2, 6), (1, 8), (4, 9)] ) returned 2, expected 8 (0/3 tests passed)"
+  },
+  {
+    "task_id": 228,
+    "function": "all_Bits_Set_In_The_Given_Range",
+    "result": "FAIL",
+    "tests_passed": "1/3",
+    "failed_test": "assert all_Bits_Set_In_The_Given_Range(4,1,2) == True",
+    "why": "all_Bits_Set_In_The_Given_Range(4,1,2) returned False, expected True (1/3 tests passed)"
+  },
+  {
+    "task_id": 108,
+    "function": "merge_sorted_list",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "(no test could run)",
+    "why": "code is not valid Python: SyntaxError: unexpected EOF while parsing (<string>, line 33) - the reply was cut off at the token limit"
+  },
+  {
+    "task_id": 249,
+    "function": "intersection_array",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 265,
+    "function": "list_split",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert list_split(['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n'],3)==[['a', 'd', 'g', 'j', 'm'], ['b', 'e', 'h', 'k', 'n'], ['c', 'f', 'i', 'l']]",
+    "why": "list_split(['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n'],3) returned [['a', 'b', 'c'], ['d', 'e', 'f'], ['g', 'h', 'i'], ['j', 'k', 'l'], ['m', 'n']], expected [['a', 'd', 'g', 'j', 'm'], ['b', 'e', 'h', 'k', 'n'], ['c', 'f', 'i', 'l']] (0/3 tests passed)"
+  },
+  {
+    "task_id": 160,
+    "function": "find_solution",
+    "result": "FAIL",
+    "tests_passed": "1/3",
+    "failed_test": "assert find_solution(2, 3, 7) == (2, 1)",
+    "why": "find_solution(2, 3, 7) returned None, expected (2, 1) (1/3 tests passed)"
+  },
+  {
+    "task_id": 280,
+    "function": "sequential_search",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 20,
+    "function": "is_woodall",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert is_woodall(383) == True",
+    "why": "is_woodall(383) crashed with RecursionError: maximum recursion depth exceeded in comparison (0/3 tests passed)"
+  },
+  {
+    "task_id": 227,
+    "function": "min_of_three",
+    "result": "FAIL",
+    "tests_passed": "2/3",
+    "failed_test": "assert min_of_three(19,15,18)==15",
+    "why": "min_of_three(19,15,18) returned 18, expected 15 (2/3 tests passed)"
+  },
+  {
+    "task_id": 398,
+    "function": "sum_of_digits",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert sum_of_digits([10,2,56])==14",
+    "why": "sum_of_digits([10,2,56]) returned [1, 2, 11], expected 14 (0/3 tests passed)"
+  },
+  {
+    "task_id": 224,
+    "function": "count_Set_Bits",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 463,
+    "function": "max_subarray_product",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert max_subarray_product([1, -2, -3, 0, 7, -8, -2]) == 112",
+    "why": "max_subarray_product([1, -2, -3, 0, 7, -8, -2]) returned 16, expected 112 (0/3 tests passed)"
+  },
+  {
+    "task_id": 476,
+    "function": "big_sum",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 235,
+    "function": "even_bit_set_number",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert even_bit_set_number(10) == 10",
+    "why": "even_bit_set_number(10) returned 11, expected 10 (0/3 tests passed)"
+  },
+  {
+    "task_id": 74,
+    "function": "is_samepatterns",
+    "result": "FAIL",
+    "tests_passed": "2/3",
+    "failed_test": "assert is_samepatterns([\"red\",\"green\",\"green\"], [\"a\", \"b\", \"b\"])==True",
+    "why": "is_samepatterns([\"red\",\"green\",\"green\"], [\"a\", \"b\", \"b\"]) returned False, expected True (2/3 tests passed)"
+  },
+  {
+    "task_id": 143,
+    "function": "find_lists",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert find_lists(([1, 2, 3, 4], [5, 6, 7, 8])) == 2",
+    "why": "find_lists(([1, 2, 3, 4], [5, 6, 7, 8])) gave the wrong result (0/3 tests passed)"
+  },
+  {
+    "task_id": 259,
+    "function": "maximize_elements",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert maximize_elements(((1, 3), (4, 5), (2, 9), (1, 10)), ((6, 7), (3, 9), (1, 1), (7, 3))) == ((6, 7), (4, 9), (2, 9), (7, 10))",
+    "why": "maximize_elements(((1, 3), (4, 5), (2, 9), (1, 10)), ((6, 7), (3, 9), (1, 1), (7, 3))) returned ((4, 5), (2, 9), (1, 10), (1, 3), (7, 3), (6, 7), (3, 9), (1, 1)), expected ((6, 7), (4, 9), (2, 9), (7, 10)) (0/3 tests passed)"
+  },
+  {
+    "task_id": 461,
+    "function": "upper_ctr",
+    "result": "FAIL",
+    "tests_passed": "1/3",
+    "failed_test": "assert upper_ctr('PYthon') == 1",
+    "why": "upper_ctr('PYthon') returned 2, expected 1 (1/3 tests passed)"
+  },
+  {
+    "task_id": 272,
+    "function": "rear_extract",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 432,
+    "function": "median_trapezium",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert median_trapezium(15,25,35)==20",
+    "why": "median_trapezium(15,25,35) returned 25.0, expected 20 (0/3 tests passed)"
+  },
+  {
+    "task_id": 453,
+    "function": "sumofFactors",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 401,
+    "function": "add_nested_tuples",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert add_nested_tuples(((1, 3), (4, 5), (2, 9), (1, 10)), ((6, 7), (3, 9), (1, 1), (7, 3))) == ((7, 10), (7, 14), (3, 10), (8, 13))",
+    "why": "add_nested_tuples(((1, 3), (4, 5), (2, 9), (1, 10)), ((6, 7), (3, 9), (1, 1), (7, 3))) returned ((4, 4), (9, 9), (11, 11), (11, 11), (13, 13), (12, 12), (2, 2), (10, 10)), expected ((7, 10), (7, 14), (3, 10), (8, 13)) (0/3 tests passed)"
+  },
+  {
+    "task_id": 278,
+    "function": "count_first_elements",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 90,
+    "function": "len_log",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 462,
+    "function": "combinations_list",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "(no test could run)",
+    "why": "code is not valid Python: SyntaxError: EOL while scanning string literal (<string>, line 12) - the reply was cut off at the token limit"
+  },
+  {
+    "task_id": 413,
+    "function": "extract_nth_element",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert extract_nth_element([('Greyson Fulton', 98, 99), ('Brady Kent', 97, 96), ('Wyatt Knott', 91, 94), ('Beau Turnbull', 94, 98)] ,0)==['Greyson Fulton', 'Brady Kent', 'Wyatt Knott', 'Beau Turnbull']",
+    "why": "extract_nth_element([('Greyson Fulton', 98, 99), ('Brady Kent', 97, 96), ('Wyatt Knott', 91, 94), ('Beau Turnbull', 94, 98)] ,0) gave the wrong result (0/3 tests passed)"
+  },
+  {
+    "task_id": 293,
+    "function": "otherside_rightangle",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 256,
+    "function": "count_Primes_nums",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 222,
+    "function": "check_type",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 69,
+    "function": "is_sublist",
+    "result": "FAIL",
+    "tests_passed": "2/3",
+    "failed_test": "assert is_sublist([2,4,3,5,7],[3,7])==False",
+    "why": "is_sublist([2,4,3,5,7],[3,7]) returned True, expected False (2/3 tests passed)"
+  },
+  {
+    "task_id": 474,
+    "function": "replace_char",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 441,
+    "function": "surfacearea_cube",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 86,
+    "function": "centered_hexagonal_number",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 56,
+    "function": "check",
+    "result": "FAIL",
+    "tests_passed": "2/3",
+    "failed_test": "assert check(73) == True",
+    "why": "check(73) returned False, expected True (2/3 tests passed)"
+  },
+  {
+    "task_id": 287,
+    "function": "square_Sum",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert square_Sum(2) == 20",
+    "why": "square_Sum(2) returned 0, expected 20 (0/3 tests passed)"
+  },
+  {
+    "task_id": 292,
+    "function": "find",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert find(10,3) == 3",
+    "why": "find(10,3) returned 0, expected 3 (0/3 tests passed)"
+  },
+  {
+    "task_id": 75,
+    "function": "find_tuples",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert find_tuples([(6, 24, 12), (7, 9, 6), (12, 18, 21)], 6) == [(6, 24, 12)]",
+    "why": "find_tuples([(6, 24, 12), (7, 9, 6), (12, 18, 21)], 6) crashed with TypeError: 'int' object is not iterable (0/3 tests passed)"
+  },
+  {
+    "task_id": 282,
+    "function": "sub_list",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 82,
+    "function": "volume_sphere",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 448,
+    "function": "cal_sum",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert cal_sum(9) == 49",
+    "why": "cal_sum(9) returned 62, expected 49 (0/3 tests passed)"
+  },
+  {
+    "task_id": 140,
+    "function": "extract_singly",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 392,
+    "function": "get_max_sum",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert get_max_sum(60) == 106",
+    "why": "get_max_sum(60) crashed with RecursionError: maximum recursion depth exceeded in comparison (0/3 tests passed)"
+  },
+  {
+    "task_id": 295,
+    "function": "sum_div",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert sum_div(8)==7",
+    "why": "sum_div(8) returned 15, expected 7 (0/3 tests passed)"
+  },
+  {
+    "task_id": 284,
+    "function": "check_element",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 57,
+    "function": "find_Max_Num",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert find_Max_Num([1,2,3]) == 321",
+    "why": "find_Max_Num([1,2,3]) returned '', expected 321 (0/3 tests passed)"
+  },
+  {
+    "task_id": 388,
+    "function": "highest_Power_of_2",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert highest_Power_of_2(10) == 8",
+    "why": "highest_Power_of_2(10) returned 15, expected 8 (0/3 tests passed)"
+  },
+  {
+    "task_id": 116,
+    "function": "tuple_to_int",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert tuple_to_int((1,2,3))==123",
+    "why": "tuple_to_int((1,2,3)) returned 6, expected 123 (0/3 tests passed)"
+  },
+  {
+    "task_id": 299,
+    "function": "max_aggregate",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert max_aggregate([('Juan Whelan',90),('Sabah Colley',88),('Peter Nichols',7),('Juan Whelan',122),('Sabah Colley',84)])==('Juan Whelan', 212)",
+    "why": "max_aggregate([('Juan Whelan',90),('Sabah Colley',88),('Peter Nichols',7),('Juan Whelan',122),('Sabah Colley',84)]) returned (122, 122), expected ('Juan Whelan', 212) (0/3 tests passed)"
+  },
+  {
+    "task_id": 405,
+    "function": "check_tuplex",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 237,
+    "function": "check_occurences",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert check_occurences([(3, 1), (1, 3), (2, 5), (5, 2), (6, 3)] ) == {(1, 3): 2, (2, 5): 2, (3, 6): 1}",
+    "why": "check_occurences([(3, 1), (1, 3), (2, 5), (5, 2), (6, 3)] ) returned {(3, 1): 1, (1, 3): 1, (2, 5): 1, (5, 2): 1, (6, 3): 1}, expected {(1, 3): 2, (2, 5): 2, (3, 6): 1} (0/3 tests passed)"
+  },
+  {
+    "task_id": 17,
+    "function": "square_perimeter",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 305,
+    "function": "start_withp",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert start_withp([\"Python PHP\", \"Java JavaScript\", \"c c++\"])==('Python', 'PHP')",
+    "why": "start_withp([\"Python PHP\", \"Java JavaScript\", \"c c++\"]) returned (), expected ('Python', 'PHP') (0/3 tests passed)"
+  },
+  {
+    "task_id": 126,
+    "function": null,
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert sum(10,15) == 6",
+    "why": "sum(10,15) crashed with TypeError: 'int' object is not iterable (0/3 tests passed)"
+  },
+  {
+    "task_id": 279,
+    "function": "is_num_decagonal",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert is_num_decagonal(3) == 27",
+    "why": "is_num_decagonal(3) returned 38.0, expected 27 (0/3 tests passed)"
+  },
+  {
+    "task_id": 267,
+    "function": "square_Sum",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert square_Sum(2) == 10",
+    "why": "square_Sum(2) returned 16.0, expected 10 (0/3 tests passed)"
+  },
+  {
+    "task_id": 131,
+    "function": "reverse_vowels",
+    "result": "FAIL",
+    "tests_passed": "1/3",
+    "failed_test": "assert reverse_vowels(\"Python\") == \"Python\"",
+    "why": "reverse_vowels(\"Python\") returned 'Pothyn', expected 'Python' (1/3 tests passed)"
+  },
+  {
+    "task_id": 434,
+    "function": "text_match_one",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "(no test could run)",
+    "why": "no function named 'text_match_one'; the model wrote ['match_string']"
+  },
+  {
+    "task_id": 268,
+    "function": "find_star_num",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert find_star_num(3) == 37",
+    "why": "find_star_num(3) returned 6, expected 37 (0/3 tests passed)"
+  },
+  {
+    "task_id": 283,
+    "function": "validate",
+    "result": "FAIL",
+    "tests_passed": "2/3",
+    "failed_test": "assert validate(51241) == False",
+    "why": "validate(51241) returned True, expected False (2/3 tests passed)"
+  },
+  {
+    "task_id": 252,
+    "function": "convert",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 464,
+    "function": "check_value",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  }
+]

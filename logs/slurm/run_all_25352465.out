@@ -1,0 +1,16 @@
+Loaded Qwen/Qwen2.5-Coder-1.5B-Instruct
+qwen | setup A | run 1 | task 11 -> PASS | 3/3 tests | 215 tokens | 5.46s
+qwen | setup A | run 1 | task 12 -> PASS | 3/3 tests | 265 tokens | 1.42s
+qwen | setup A | run 1 | task 14 -> PASS | 3/3 tests | 129 tokens | 1.02s
+qwen | setup A | run 1 | task 16 -> PASS | 3/3 tests | 259 tokens | 5.50s
+qwen | setup A | run 1 | task 17 -> PASS | 3/3 tests | 108 tokens | 0.73s
+qwen setup A run 1 pass rate: 5/5
+Log saved to: logs/qwen_setupA_run1.jsonl
+Loaded Qwen/Qwen2.5-Coder-1.5B-Instruct
+qwen | setup B | run 1 | task 11 -> FAIL (runtime_error) | 0/3 tests | 1034 tokens | 19.07s
+qwen | setup B | run 1 | task 12 -> PASS | 3/3 tests | 1193 tokens | 15.53s
+qwen | setup B | run 1 | task 14 -> FAIL (wrong_answer) | 0/3 tests | 885 tokens | 13.52s
+qwen | setup B | run 1 | task 16 -> FAIL (wrong_answer) | 2/3 tests | 824 tokens | 11.41s
+qwen | setup B | run 1 | task 17 -> PASS | 3/3 tests | 534 tokens | 6.26s
+qwen setup B run 1 pass rate: 2/5
+Log saved to: logs/qwen_setupB_run1.jsonl

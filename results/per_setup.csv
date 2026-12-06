@@ -1,0 +1,7 @@
+model,setup,runs,attempts,passed,pass_at_1,avg_tokens,avg_gpu_s,avg_wall_s
+Llama-3.2-1B-Instruct,A,3,60,30,0.5,236.85,0.844,0.847
+Llama-3.2-1B-Instruct,B,3,60,21,0.35,1303.35,7.151,7.156
+Llama-3.2-1B-Instruct,C,3,60,15,0.25,1084.0,6.188,6.192
+Qwen2.5-Coder-1.5B-Instruct,A,3,60,27,0.45,216.1,1.306,1.309
+Qwen2.5-Coder-1.5B-Instruct,B,3,60,36,0.6,1059.2,9.17,9.175
+Qwen2.5-Coder-1.5B-Instruct,C,3,60,30,0.5,1142.35,10.293,10.298

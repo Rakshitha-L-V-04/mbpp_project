@@ -1,0 +1,144 @@
+Loaded Qwen/Qwen2.5-Coder-1.5B-Instruct
+qwen | setup A | run 1 | task 11 -> PASS | 215 tokens | 5.86s
+qwen | setup A | run 1 | task 12 -> PASS | 265 tokens | 1.43s
+qwen | setup A | run 1 | task 14 -> PASS | 129 tokens | 1.05s
+qwen | setup A | run 1 | task 16 -> PASS | 259 tokens | 5.71s
+qwen | setup A | run 1 | task 17 -> PASS | 108 tokens | 0.76s
+qwen | setup A | run 1 | task 18 -> PASS | 195 tokens | 2.99s
+qwen | setup A | run 1 | task 19 -> PASS | 204 tokens | 3.30s
+qwen | setup A | run 1 | task 20 -> FAIL: is_woodall(383) returned False, expected True (2/3 tests passed) | 242 tokens | 5.55s
+qwen | setup A | run 1 | task 56 -> FAIL: check(73) returned False, expected True (2/3 tests passed) | 115 tokens | 1.13s
+qwen | setup A | run 1 | task 57 -> PASS | 179 tokens | 2.33s
+qwen | setup A | run 1 | task 58 -> PASS | 134 tokens | 0.87s
+qwen | setup A | run 1 | task 59 -> PASS | 144 tokens | 1.99s
+qwen | setup A | run 1 | task 61 -> PASS | 186 tokens | 2.93s
+qwen | setup A | run 1 | task 62 -> PASS | 133 tokens | 0.57s
+qwen | setup A | run 1 | task 63 -> FAIL: max_difference([(3, 5), (1, 7), (10, 3), (1, 2)]) returned 9, expected 7 (1/3 tests passed) | 281 tokens | 4.34s
+qwen | setup A | run 1 | task 64 -> PASS | 259 tokens | 1.73s
+qwen | setup A | run 1 | task 65 -> PASS | 278 tokens | 5.26s
+qwen | setup A | run 1 | task 66 -> PASS | 128 tokens | 0.94s
+qwen | setup A | run 1 | task 67 -> FAIL: bell_number(10) returned 512, expected 115975 (1/3 tests passed) | 256 tokens | 4.28s
+qwen | setup A | run 1 | task 68 -> FAIL: is_Monotonic([1, 3, 2]) returned True, expected False (2/3 tests passed) | 196 tokens | 3.00s
+qwen setup A run 1 pass rate: 15/20
+Log saved to: logs/qwen_setupA_run1.jsonl
+Simple log saved to: logs/simple/qwen_setupA_run1.json
+Loaded Qwen/Qwen2.5-Coder-1.5B-Instruct
+qwen | setup B | run 1 | task 11 -> FAIL: remove_Occ("hello","l") crashed with AttributeError: 'list' object has no attribute 'rindex' (0/3 tests passed) | 1034 tokens | 19.70s
+qwen | setup B | run 1 | task 12 -> PASS | 1193 tokens | 16.16s
+qwen | setup B | run 1 | task 14 -> FAIL: find_Volume(10,8,6) returned 5760.0, expected 240 (0/3 tests passed) | 885 tokens | 14.00s
+qwen | setup B | run 1 | task 16 -> FAIL: text_lowercase_underscore("Aaab_abbbc") returned True, expected False (2/3 tests passed) | 824 tokens | 11.84s
+qwen | setup B | run 1 | task 17 -> PASS | 534 tokens | 6.50s
+qwen | setup B | run 1 | task 18 -> FAIL: remove_dirty_chars("probasscurve", "pros") returned 'probascuve', expected 'bacuve' (0/3 tests passed) | 650 tokens | 8.93s
+qwen | setup B | run 1 | task 19 -> PASS | 899 tokens | 13.51s
+qwen | setup B | run 1 | task 20 -> FAIL: is_woodall(383) returned False, expected True (2/3 tests passed) | 990 tokens | 18.45s
+qwen | setup B | run 1 | task 56 -> PASS | 752 tokens | 11.67s
+qwen | setup B | run 1 | task 57 -> PASS | 874 tokens | 12.41s
+qwen | setup B | run 1 | task 58 -> FAIL: no function named 'opposite_Signs'; the model wrote ['opposite_signs'] | 974 tokens | 16.63s
+qwen | setup B | run 1 | task 59 -> FAIL: is_octagonal(5) returned 120, expected 65 (0/3 tests passed) | 678 tokens | 9.17s
+qwen | setup B | run 1 | task 61 -> FAIL: count_Substrings('112112') crashed with NameError: name 'substring' is not defined (0/3 tests passed) | 978 tokens | 17.02s
+qwen | setup B | run 1 | task 62 -> PASS | 705 tokens | 9.85s
+qwen | setup B | run 1 | task 63 -> FAIL: max_difference([(3, 5), (1, 7), (10, 3), (1, 2)]) returned 6, expected 7 (2/3 tests passed) | 841 tokens | 11.75s
+qwen | setup B | run 1 | task 64 -> PASS | 1038 tokens | 11.49s
+qwen | setup B | run 1 | task 65 -> PASS | 942 tokens | 13.55s
+qwen | setup B | run 1 | task 66 -> PASS | 709 tokens | 11.64s
+qwen | setup B | run 1 | task 67 -> FAIL: bell_number(2) returned 3, expected 2 (0/3 tests passed) | 1233 tokens | 23.97s
+qwen | setup B | run 1 | task 68 -> PASS | 969 tokens | 16.12s
+qwen setup B run 1 pass rate: 10/20
+Log saved to: logs/qwen_setupB_run1.jsonl
+Simple log saved to: logs/simple/qwen_setupB_run1.json
+Loaded Qwen/Qwen2.5-Coder-1.5B-Instruct
+qwen | setup C | run 1 | task 11 -> PASS | 1069 tokens | 21.40s
+qwen | setup C | run 1 | task 12 -> FAIL: code is not valid Python: SyntaxError: closing parenthesis ')' does not match opening parenthesis '[' (<string>, line 16) - the reply was cut off at the token limit | 1293 tokens | 20.19s
+qwen | setup C | run 1 | task 14 -> FAIL: find_Volume(10,8,6) crashed with TypeError: find_Volume() takes 2 positional arguments but 3 were given (0/3 tests passed) | 926 tokens | 15.86s
+qwen | setup C | run 1 | task 16 -> FAIL: text_lowercase_underscore("aab_Abbbc") returned True, expected False (1/3 tests passed) | 1071 tokens | 20.83s
+qwen | setup C | run 1 | task 17 -> PASS | 693 tokens | 9.33s
+qwen | setup C | run 1 | task 18 -> PASS | 626 tokens | 9.63s
+qwen | setup C | run 1 | task 19 -> PASS | 1049 tokens | 19.34s
+qwen | setup C | run 1 | task 20 -> FAIL: is_woodall(254) returned True, expected False (1/3 tests passed) | 1085 tokens | 22.23s
+qwen | setup C | run 1 | task 56 -> PASS | 941 tokens | 17.66s
+qwen | setup C | run 1 | task 57 -> PASS | 933 tokens | 14.95s
+qwen | setup C | run 1 | task 58 -> PASS | 1003 tokens | 17.89s
+qwen | setup C | run 1 | task 59 -> PASS | 791 tokens | 11.53s
+qwen | setup C | run 1 | task 61 -> FAIL: count_Substrings('112112') returned 3, expected 6 (0/3 tests passed) | 952 tokens | 16.30s
+qwen | setup C | run 1 | task 62 -> PASS | 952 tokens | 15.58s
+qwen | setup C | run 1 | task 63 -> PASS | 1173 tokens | 20.28s
+qwen | setup C | run 1 | task 64 -> PASS | 1085 tokens | 13.60s
+qwen | setup C | run 1 | task 65 -> FAIL: no function named 'recursive_list_sum'; the model wrote ['flatten_and_sum'] | 963 tokens | 14.67s
+qwen | setup C | run 1 | task 66 -> PASS | 736 tokens | 10.65s
+qwen | setup C | run 1 | task 67 -> FAIL: bell_number(2) crashed with NameError: name 'math' is not defined (0/3 tests passed) | 1266 tokens | 26.80s
+qwen | setup C | run 1 | task 68 -> FAIL: is_Monotonic([6, 5, 4, 4]) returned False, expected True (1/3 tests passed) | 897 tokens | 14.76s
+qwen setup C run 1 pass rate: 12/20
+Log saved to: logs/qwen_setupC_run1.json
+Simple log saved to: logs/simple/qwen_setupC_run1.json
+Loaded meta-llama/Llama-3.2-1B-Instruct
+llama | setup A | run 1 | task 11 -> FAIL: remove_Occ("hello","l") returned 'ell', expected 'heo' (2/3 tests passed) | 306 tokens | 4.62s
+llama | setup A | run 1 | task 12 -> FAIL: sort_matrix([[1, 2, 3], [2, 4, 5], [1, 1, 1]]) returned [[2, 4, 5], [1, 2, 3], [1, 1, 1]], expected [[1, 1, 1], [1, 2, 3], [2, 4, 5]] (0/3 tests passed) | 510 tokens | 6.05s
+llama | setup A | run 1 | task 14 -> FAIL: find_Volume(10,8,6) returned 2880.0, expected 240 (0/3 tests passed) | 319 tokens | 4.59s
+llama | setup A | run 1 | task 16 -> FAIL: text_lowercase_underscore("aab_Abbbc") returned True, expected False (1/3 tests passed) | 157 tokens | 0.66s
+llama | setup A | run 1 | task 17 -> PASS | 174 tokens | 1.59s
+llama | setup A | run 1 | task 18 -> PASS | 183 tokens | 1.07s
+llama | setup A | run 1 | task 19 -> PASS | 229 tokens | 2.13s
+llama | setup A | run 1 | task 20 -> FAIL: is_woodall(383) returned False, expected True (2/3 tests passed) | 132 tokens | 0.52s
+llama | setup A | run 1 | task 56 -> FAIL: check(70) crashed with TypeError: unsupported operand type(s) for -: 'str' and 'int' (0/3 tests passed) | 131 tokens | 0.63s
+llama | setup A | run 1 | task 57 -> PASS | 161 tokens | 0.66s
+llama | setup A | run 1 | task 58 -> PASS | 160 tokens | 0.68s
+llama | setup A | run 1 | task 59 -> FAIL: is_octagonal(5) returned 40, expected 65 (0/3 tests passed) | 216 tokens | 2.55s
+llama | setup A | run 1 | task 61 -> FAIL: count_Substrings('112112') crashed with AttributeError: 'int' object has no attribute 'isdigit' (0/3 tests passed) | 292 tokens | 4.04s
+llama | setup A | run 1 | task 62 -> PASS | 146 tokens | 0.36s
+llama | setup A | run 1 | task 63 -> FAIL: max_difference([(3, 5), (1, 7), (10, 3), (1, 2)]) returned 4, expected 7 (0/3 tests passed) | 318 tokens | 3.40s
+llama | setup A | run 1 | task 64 -> PASS | 240 tokens | 0.59s
+llama | setup A | run 1 | task 65 -> PASS | 258 tokens | 2.71s
+llama | setup A | run 1 | task 66 -> PASS | 150 tokens | 0.59s
+llama | setup A | run 1 | task 67 -> FAIL: bell_number(10) returned 89, expected 115975 (1/3 tests passed) | 553 tokens | 9.99s
+llama | setup A | run 1 | task 68 -> PASS | 255 tokens | 2.72s
+llama setup A run 1 pass rate: 10/20
+Log saved to: logs/llama_setupA_run1.json
+Simple log saved to: logs/simple/llama_setupA_run1.json
+Loaded meta-llama/Llama-3.2-1B-Instruct
+llama | setup B | run 1 | task 11 -> FAIL: remove_Occ("abcda","a") returned '', expected 'bcd' (1/3 tests passed) | 989 tokens | 10.61s
+llama | setup B | run 1 | task 12 -> FAIL: sort_matrix([[1, 2, 3], [2, 4, 5], [1, 1, 1]]) returned [[1, 2, 3], [2, 4, 5], [1, 1, 1]], expected [[1, 1, 1], [1, 2, 3], [2, 4, 5]] (0/3 tests passed) | 1323 tokens | 12.10s
+llama | setup B | run 1 | task 14 -> FAIL: find_Volume(10,8,6) returned 144.0, expected 240 (1/3 tests passed) | 984 tokens | 10.17s
+llama | setup B | run 1 | task 16 -> FAIL: text_lowercase_underscore("aab_cbbbc") crashed with IndexError: string index out of range (0/3 tests passed) | 1031 tokens | 10.91s
+llama | setup B | run 1 | task 17 -> PASS | 897 tokens | 9.60s
+llama | setup B | run 1 | task 18 -> PASS | 1083 tokens | 11.79s
+llama | setup B | run 1 | task 19 -> PASS | 990 tokens | 9.54s
+llama | setup B | run 1 | task 20 -> FAIL: is_woodall(383) returned False, expected True (2/3 tests passed) | 937 tokens | 10.07s
+llama | setup B | run 1 | task 56 -> FAIL: check(73) returned False, expected True (2/3 tests passed) | 943 tokens | 10.04s
+llama | setup B | run 1 | task 57 -> FAIL: find_Max_Num([1,2,3]) crashed with ValueError: invalid literal for int() with base 10: '' (0/3 tests passed) | 1228 tokens | 15.28s
+llama | setup B | run 1 | task 58 -> FAIL: opposite_Signs(3,2) returned True, expected False (3/4 tests passed) | 911 tokens | 7.98s
+llama | setup B | run 1 | task 59 -> FAIL: is_octagonal(5) returned 30, expected 65 (0/3 tests passed) | 852 tokens | 8.40s
+llama | setup B | run 1 | task 61 -> PASS | 931 tokens | 9.00s
+llama | setup B | run 1 | task 62 -> PASS | 930 tokens | 8.43s
+llama | setup B | run 1 | task 63 -> FAIL: max_difference([(4, 6), (2, 17), (9, 13), (11, 12)]) returned 0, expected 15 (1/3 tests passed) | 1160 tokens | 11.94s
+llama | setup B | run 1 | task 64 -> PASS | 1265 tokens | 12.38s
+llama | setup B | run 1 | task 65 -> FAIL: recursive_list_sum(([1, 2, [3,4],[5,6]])) crashed with TypeError: can only concatenate list (not "int") to list (0/3 tests passed) | 1017 tokens | 9.95s
+llama | setup B | run 1 | task 66 -> PASS | 896 tokens | 7.94s
+llama | setup B | run 1 | task 67 -> FAIL: bell_number(2) returned 3, expected 2 (0/3 tests passed) | 1081 tokens | 12.38s
+llama | setup B | run 1 | task 68 -> FAIL: is_Monotonic([6, 5, 4, 4]) returned False, expected True (1/3 tests passed) | 1039 tokens | 10.66s
+llama setup B run 1 pass rate: 7/20
+Log saved to: logs/llama_setupB_run1.json
+Simple log saved to: logs/simple/llama_setupB_run1.json
+Loaded meta-llama/Llama-3.2-1B-Instruct
+llama | setup C | run 1 | task 11 -> FAIL: remove_Occ("hello","l") returned 'eo', expected 'heo' (2/3 tests passed) | 1126 tokens | 13.94s
+llama | setup C | run 1 | task 12 -> FAIL: sort_matrix([[1, 2, 3], [2, 4, 5], [1, 1, 1]]) crashed with TypeError: 'int' object is not callable (0/3 tests passed) | 1430 tokens | 14.80s
+llama | setup C | run 1 | task 14 -> FAIL: find_Volume(10,8,6) crashed with TypeError: find_Volume() missing 1 required positional argument: 'height' (0/3 tests passed) | 1292 tokens | 17.49s
+llama | setup C | run 1 | task 16 -> FAIL: text_lowercase_underscore("aab_Abbbc") returned True, expected False (1/3 tests passed) | 1025 tokens | 10.95s
+llama | setup C | run 1 | task 17 -> PASS | 604 tokens | 6.33s
+llama | setup C | run 1 | task 18 -> PASS | 1153 tokens | 13.49s
+llama | setup C | run 1 | task 19 -> PASS | 1141 tokens | 13.21s
+llama | setup C | run 1 | task 20 -> PASS | 702 tokens | 7.46s
+llama | setup C | run 1 | task 56 -> FAIL: check(70) returned True, expected False (1/3 tests passed) | 883 tokens | 8.74s
+llama | setup C | run 1 | task 57 -> FAIL: no function named 'find_Max_Num'; the model wrote ['find_max_num'] | 1087 tokens | 12.12s
+llama | setup C | run 1 | task 58 -> FAIL: opposite_Signs(1,-2) returned False, expected True (2/4 tests passed) | 996 tokens | 10.24s
+llama | setup C | run 1 | task 59 -> FAIL: is_octagonal(5) returned False, expected 65 (0/3 tests passed) | 970 tokens | 10.64s
+llama | setup C | run 1 | task 61 -> PASS | 1214 tokens | 15.69s
+llama | setup C | run 1 | task 62 -> PASS | 1019 tokens | 10.63s
+llama | setup C | run 1 | task 63 -> FAIL: max_difference([(3, 5), (1, 7), (10, 3), (1, 2)]) returned 6, expected 7 (2/3 tests passed) | 1221 tokens | 13.43s
+llama | setup C | run 1 | task 64 -> PASS | 1305 tokens | 13.46s
+llama | setup C | run 1 | task 65 -> FAIL: recursive_list_sum(([1, 2, [3,4],[5,6]])) crashed with TypeError: unsupported operand type(s) for +: 'int' and 'list' (0/3 tests passed) | 1337 tokens | 17.65s
+llama | setup C | run 1 | task 66 -> PASS | 1068 tokens | 13.04s
+llama | setup C | run 1 | task 67 -> FAIL: bell_number(2) returned 0, expected 2 (0/3 tests passed) | 1040 tokens | 11.57s
+llama | setup C | run 1 | task 68 -> FAIL: is_Monotonic([6, 5, 4, 4]) returned False, expected True (2/3 tests passed) | 1110 tokens | 12.45s
+llama setup C run 1 pass rate: 8/20
+Log saved to: logs/llama_setupC_run1.json
+Simple log saved to: logs/simple/llama_setupC_run1.json

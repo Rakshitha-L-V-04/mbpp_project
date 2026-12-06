@@ -1,0 +1,53 @@
+============================================================
+Task 11 -> PASS
+Tokens: 148 | Seconds: 1.85
+Code:
+def remove_Occ(str, char):
+    str = str.replace(char, '', 1)  # Remove the first occurrence
+    return str.replace(char, '', 1)  # Remove the second occurrence
+============================================================
+Task 12 -> PASS
+Tokens: 271 | Seconds: 1.05
+Code:
+def sort_matrix(matrix):
+    # Sort the matrix by the sum of each row in ascending order
+    sorted_matrix = sorted(matrix, key=lambda x: sum(x))
+    return sorted_matrix
+============================================================
+Task 14 -> PASS
+Tokens: 172 | Seconds: 1.67
+Code:
+def find_Volume(base_length, base_width, height):
+    # Calculate the area of the triangular base
+    triangular_area = 0.5 * base_length * base_width
+    
+    # Calculate the volume of the prism by multiplying the base area by the height
+    volume = triangular_area * height
+    
+    return volume
+============================================================
+Task 16 -> PASS
+Tokens: 238 | Seconds: 3.07
+Code:
+import re
+
+def text_lowercase_underscore(text):
+    # Regular expression to find sequences of lowercase letters joined by an underscore
+    pattern = r'^[a-z]+_[a-z]+$'
+    # Search for the pattern in the input text
+    match = re.search(pattern, text)
+    # Return True if a match is found, False otherwise
+    return bool(match)
+
+# Test cases
+assert text_lowercase_underscore("aab_cbbbc") == (True)
+assert text_lowercase_underscore("aab_Abbbc") == (False)
+assert text_lowercase_underscore("Aaab_abbbc") == (False)
+============================================================
+Task 17 -> PASS
+Tokens: 108 | Seconds: 0.48
+Code:
+def square_perimeter(side_length):
+    return 4 * side_length
+============================================================
+Setup A pass rate: 5/5

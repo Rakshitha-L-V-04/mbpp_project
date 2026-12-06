@@ -1,0 +1,21 @@
+Setup A | run 1 | task 11 -> PASS | 215 tokens | 4.41s
+Setup A | run 1 | task 12 -> PASS | 265 tokens | 1.10s
+Setup A | run 1 | task 14 -> PASS | 129 tokens | 0.78s
+Setup A | run 1 | task 16 -> PASS | 259 tokens | 4.20s
+Setup A | run 1 | task 17 -> PASS | 108 tokens | 0.56s
+Setup A run 1 pass rate: 5/5
+Log saved to: logs/setupA_run1.jsonl
+Setup B | run 1 | task 11 -> FAIL | 1034 tokens | 14.84s
+Setup B | run 1 | task 12 -> PASS | 1193 tokens | 11.99s
+Setup B | run 1 | task 14 -> FAIL | 885 tokens | 10.43s
+Setup B | run 1 | task 16 -> FAIL | 824 tokens | 8.83s
+Setup B | run 1 | task 17 -> PASS | 534 tokens | 4.92s
+Setup B run 1 pass rate: 2/5
+Log saved to: logs/setupB_run1.jsonl
+Setup C | run 1 | task 11 -> PASS | 1069 tokens | 16.09s
+Setup C | run 1 | task 12 -> FAIL | 1293 tokens | 15.12s
+Setup C | run 1 | task 14 -> FAIL | 926 tokens | 11.84s
+Setup C | run 1 | task 16 -> FAIL | 1071 tokens | 15.54s
+Setup C | run 1 | task 17 -> PASS | 693 tokens | 6.98s
+Setup C run 1 pass rate: 2/5
+Log saved to: logs/setupC_run1.jsonl

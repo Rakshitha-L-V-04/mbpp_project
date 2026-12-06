@@ -1,0 +1,7 @@
+model,setup,mixed,runtime_error,timeout,wrong_answer
+Llama-3.2-1B-Instruct,A,0,12,0,18
+Llama-3.2-1B-Instruct,B,0,6,3,30
+Llama-3.2-1B-Instruct,C,0,12,0,33
+Qwen2.5-Coder-1.5B-Instruct,A,3,3,0,27
+Qwen2.5-Coder-1.5B-Instruct,B,0,3,0,21
+Qwen2.5-Coder-1.5B-Instruct,C,3,3,0,24

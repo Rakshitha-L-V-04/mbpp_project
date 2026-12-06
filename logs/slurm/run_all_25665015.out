@@ -1,0 +1,144 @@
+Loaded Qwen/Qwen2.5-Coder-1.5B-Instruct
+qwen | setup A | run 2 | task 309 -> PASS | 121 tokens | 1.64s
+qwen | setup A | run 2 | task 77 -> FAIL: is_Diff(1212112) returned False, expected True (2/3 tests passed) | 144 tokens | 0.94s
+qwen | setup A | run 2 | task 460 -> PASS | 170 tokens | 0.76s
+qwen | setup A | run 2 | task 395 -> PASS | 186 tokens | 2.21s
+qwen | setup A | run 2 | task 168 -> PASS | 149 tokens | 0.50s
+qwen | setup A | run 2 | task 447 -> PASS | 220 tokens | 0.62s
+qwen | setup A | run 2 | task 473 -> FAIL: tuple_intersection([(3, 4), (5, 6), (9, 10), (4, 5)] , [(5, 4), (3, 4), (6, 5), (9, 11)]) returned {(3, 4)}, expected {(4, 5), (5, 6), (3, 4)} (0/3 tests passed) | 349 tokens | 1.88s
+qwen | setup A | run 2 | task 16 -> PASS | 259 tokens | 4.08s
+qwen | setup A | run 2 | task 430 -> FAIL: parabola_directrix(5,3,2) returned -5.625, expected -198 (0/3 tests passed) | 153 tokens | 0.93s
+qwen | setup A | run 2 | task 91 -> FAIL: find_substring(["red", "black", "white", "green", "orange"],"ack") returned False, expected True (1/3 tests passed) | 162 tokens | 0.56s
+qwen | setup A | run 2 | task 165 -> PASS | 172 tokens | 1.43s
+qwen | setup A | run 2 | task 104 -> FAIL: sort_sublists((["green", "orange"], ["black", "white"], ["white", "black", "orange"])) returned [[['green', 'orange']], [['black', 'white']], [['black', 'orange', 'white']]], expected [['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white']] (0/3 tests passed) | 239 tokens | 0.97s
+qwen | setup A | run 2 | task 99 -> FAIL: decimal_to_binary(7) returned '0111', expected '111' (2/3 tests passed) | 142 tokens | 0.68s
+qwen | setup A | run 2 | task 135 -> FAIL: hexagonal_num(10) returned 280, expected 190 (0/3 tests passed) | 125 tokens | 0.68s
+qwen | setup A | run 2 | task 399 -> PASS | 260 tokens | 1.75s
+qwen | setup A | run 2 | task 164 -> FAIL: are_equivalent(23, 47) returned False, expected True (2/3 tests passed) | 175 tokens | 1.75s
+qwen | setup A | run 2 | task 119 -> FAIL: search([1,1,3,3,4,4,5,5,7,7,8]) returned 5, expected 8 (1/3 tests passed) | 212 tokens | 2.21s
+qwen | setup A | run 2 | task 141 -> PASS | 332 tokens | 3.91s
+qwen | setup A | run 2 | task 445 -> FAIL: index_multiplication(((1, 3), (4, 5), (2, 9), (1, 10)),((6, 7), (3, 9), (1, 1), (7, 3)) ) crashed with TypeError: can't multiply sequence by non-int of type 'tuple' (0/3 tests passed) | 381 tokens | 1.51s
+qwen | setup A | run 2 | task 306 -> FAIL: max_sum_increasing_subseq([1, 101, 2, 3, 100, 4, 5 ], 7, 4, 6) returned 6, expected 11 (0/3 tests passed) | 371 tokens | 4.10s
+qwen setup A run 2 pass rate: 9/20
+Log saved to: logs/qwen_setupA_run2.json
+Simple log saved to: logs/simple/qwen_setupA_run2.json
+Loaded Qwen/Qwen2.5-Coder-1.5B-Instruct
+qwen | setup B | run 2 | task 309 -> PASS | 674 tokens | 6.86s
+qwen | setup B | run 2 | task 77 -> PASS | 939 tokens | 11.83s
+qwen | setup B | run 2 | task 460 -> PASS | 937 tokens | 10.04s
+qwen | setup B | run 2 | task 395 -> PASS | 931 tokens | 11.74s
+qwen | setup B | run 2 | task 168 -> PASS | 750 tokens | 6.91s
+qwen | setup B | run 2 | task 447 -> PASS | 1034 tokens | 9.61s
+qwen | setup B | run 2 | task 473 -> FAIL: tuple_intersection([(3, 4), (5, 6), (9, 10), (4, 5)] , [(5, 4), (3, 4), (6, 5), (9, 11)]) returned ((3, 4),), expected {(4, 5), (5, 6), (3, 4)} (0/3 tests passed) | 1438 tokens | 16.32s
+qwen | setup B | run 2 | task 16 -> FAIL: text_lowercase_underscore("aab_Abbbc") returned True, expected False (1/3 tests passed) | 872 tokens | 9.83s
+qwen | setup B | run 2 | task 430 -> FAIL: parabola_directrix(5,3,2) returned -0.05, expected -198 (0/3 tests passed) | 923 tokens | 10.80s
+qwen | setup B | run 2 | task 91 -> PASS | 823 tokens | 8.05s
+qwen | setup B | run 2 | task 165 -> PASS | 938 tokens | 11.19s
+qwen | setup B | run 2 | task 104 -> PASS | 1066 tokens | 10.42s
+qwen | setup B | run 2 | task 99 -> PASS | 843 tokens | 9.08s
+qwen | setup B | run 2 | task 135 -> FAIL: hexagonal_num(10) returned 55, expected 190 (0/3 tests passed) | 726 tokens | 7.66s
+qwen | setup B | run 2 | task 399 -> FAIL: bitwise_xor((10, 4, 6, 9), (5, 2, 3, 3)) returned [15, 6, 5, 10], expected (15, 6, 5, 10) (0/3 tests passed) | 1060 tokens | 10.27s
+qwen | setup B | run 2 | task 164 -> FAIL: are_equivalent(23, 47) returned False, expected True (2/3 tests passed) | 870 tokens | 9.69s
+qwen | setup B | run 2 | task 119 -> FAIL: search([1,1,2,2,3]) returned 2, expected 3 (0/3 tests passed) | 672 tokens | 6.47s
+qwen | setup B | run 2 | task 141 -> FAIL: pancake_sort([15, 79, 25, 38, 69]) returned None, expected [15, 25, 38, 69, 79] (0/3 tests passed) | 1057 tokens | 10.39s
+qwen | setup B | run 2 | task 445 -> PASS | 1346 tokens | 11.06s
+qwen | setup B | run 2 | task 306 -> FAIL: max_sum_increasing_subseq([1, 101, 2, 3, 100, 4, 5 ], 7, 4, 6) crashed with IndexError: list index out of range (0/3 tests passed) | 1273 tokens | 14.72s
+qwen setup B run 2 pass rate: 11/20
+Log saved to: logs/qwen_setupB_run2.json
+Simple log saved to: logs/simple/qwen_setupB_run2.json
+Loaded Qwen/Qwen2.5-Coder-1.5B-Instruct
+qwen | setup C | run 2 | task 309 -> PASS | 786 tokens | 8.52s
+qwen | setup C | run 2 | task 77 -> PASS | 1043 tokens | 15.02s
+qwen | setup C | run 2 | task 460 -> PASS | 941 tokens | 10.28s
+qwen | setup C | run 2 | task 395 -> PASS | 921 tokens | 11.65s
+qwen | setup C | run 2 | task 168 -> PASS | 693 tokens | 6.20s
+qwen | setup C | run 2 | task 447 -> PASS | 1036 tokens | 9.85s
+qwen | setup C | run 2 | task 473 -> FAIL: tuple_intersection([(3, 4), (5, 6), (9, 10), (4, 5)] , [(5, 4), (3, 4), (6, 5), (9, 11)]) returned [(3, 4)], expected {(4, 5), (5, 6), (3, 4)} (0/3 tests passed) | 1153 tokens | 9.25s
+qwen | setup C | run 2 | task 16 -> FAIL: text_lowercase_underscore("Aaab_abbbc") returned True, expected False (2/3 tests passed) | 909 tokens | 10.89s
+qwen | setup C | run 2 | task 430 -> FAIL: parabola_directrix(5,3,2) returned -0.3669724770642202, expected -198 (0/3 tests passed) | 932 tokens | 11.32s
+qwen | setup C | run 2 | task 91 -> PASS | 695 tokens | 5.85s
+qwen | setup C | run 2 | task 165 -> FAIL: count_char_position("xbcefg") returned 0, expected 2 (0/3 tests passed) | 862 tokens | 9.22s
+qwen | setup C | run 2 | task 104 -> FAIL: sort_sublists((["green", "orange"], ["black", "white"], ["white", "black", "orange"])) returned (['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white']), expected [['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white']] (0/3 tests passed) | 1100 tokens | 11.30s
+qwen | setup C | run 2 | task 99 -> PASS | 827 tokens | 8.78s
+qwen | setup C | run 2 | task 135 -> FAIL: hexagonal_num(10) returned 280, expected 190 (0/3 tests passed) | 813 tokens | 9.00s
+qwen | setup C | run 2 | task 399 -> FAIL: bitwise_xor((10, 4, 6, 9), (5, 2, 3, 3)) returned [15, 6, 5, 10], expected (15, 6, 5, 10) (0/3 tests passed) | 976 tokens | 9.12s
+qwen | setup C | run 2 | task 164 -> FAIL: are_equivalent(23, 47) returned False, expected True (2/3 tests passed) | 936 tokens | 11.82s
+qwen | setup C | run 2 | task 119 -> FAIL: search([1,1,2,2,3]) returned 2, expected 3 (0/3 tests passed) | 920 tokens | 10.06s
+qwen | setup C | run 2 | task 141 -> FAIL: pancake_sort([15, 79, 25, 38, 69]) crashed with ValueError: 5 is not in list (0/3 tests passed) | 1236 tokens | 15.74s
+qwen | setup C | run 2 | task 445 -> PASS | 1329 tokens | 10.75s
+qwen | setup C | run 2 | task 306 -> FAIL: max_sum_increasing_subseq([1, 101, 2, 3, 100, 4, 5 ], 7, 4, 6) crashed with IndexError: list index out of range (0/3 tests passed) | 1304 tokens | 15.75s
+qwen setup C run 2 pass rate: 9/20
+Log saved to: logs/qwen_setupC_run2.json
+Simple log saved to: logs/simple/qwen_setupC_run2.json
+Loaded meta-llama/Llama-3.2-1B-Instruct
+llama | setup A | run 2 | task 309 -> PASS | 138 tokens | 0.59s
+llama | setup A | run 2 | task 77 -> FAIL: is_Diff (12345) returned True, expected False (0/3 tests passed) | 145 tokens | 0.36s
+llama | setup A | run 2 | task 460 -> PASS | 188 tokens | 0.38s
+llama | setup A | run 2 | task 395 -> PASS | 208 tokens | 1.28s
+llama | setup A | run 2 | task 168 -> PASS | 171 tokens | 0.29s
+llama | setup A | run 2 | task 447 -> PASS | 212 tokens | 0.37s
+llama | setup A | run 2 | task 473 -> FAIL: tuple_intersection([(3, 4), (5, 6), (9, 10), (4, 5)] , [(5, 4), (3, 4), (6, 5), (9, 11)]) crashed with TypeError: tuple_intersection() takes 1 positional argument but 2 were given (0/3 tests passed) | 325 tokens | 0.49s
+llama | setup A | run 2 | task 16 -> PASS | 172 tokens | 0.52s
+llama | setup A | run 2 | task 430 -> FAIL: parabola_directrix(5,3,2) returned -0.05, expected -198 (0/3 tests passed) | 165 tokens | 0.46s
+llama | setup A | run 2 | task 91 -> FAIL: find_substring(["red", "black", "white", "green", "orange"],"ack") returned False, expected True (1/3 tests passed) | 254 tokens | 1.49s
+llama | setup A | run 2 | task 165 -> FAIL: count_char_position("xbcefg") returned 6, expected 2 (0/3 tests passed) | 225 tokens | 1.33s
+llama | setup A | run 2 | task 104 -> PASS | 255 tokens | 0.46s
+llama | setup A | run 2 | task 99 -> PASS | 151 tokens | 0.30s
+llama | setup A | run 2 | task 135 -> PASS | 184 tokens | 1.09s
+llama | setup A | run 2 | task 399 -> FAIL: bitwise_xor((10, 4, 6, 9), (5, 2, 3, 3)) crashed with TypeError: unsupported operand type(s) for ^=: 'tuple' and 'tuple' (0/3 tests passed) | 245 tokens | 0.59s
+llama | setup A | run 2 | task 164 -> FAIL: are_equivalent(36, 57) returned True, expected False (1/3 tests passed) | 204 tokens | 1.18s
+llama | setup A | run 2 | task 119 -> PASS | 222 tokens | 1.07s
+llama | setup A | run 2 | task 141 -> FAIL: pancake_sort([15, 79, 25, 38, 69]) returned [2, 2, 2, 2, 1], expected [15, 25, 38, 69, 79] (0/3 tests passed) | 282 tokens | 1.53s
+llama | setup A | run 2 | task 445 -> FAIL: index_multiplication(((1, 3), (4, 5), (2, 9), (1, 10)),((6, 7), (3, 9), (1, 1), (7, 3)) ) crashed with TypeError: can't multiply sequence by non-int of type 'tuple' (0/3 tests passed) | 360 tokens | 0.58s
+llama | setup A | run 2 | task 306 -> FAIL: max_sum_increasing_subseq([1, 101, 2, 3, 100, 4, 5 ], 7, 4, 6) crashed with TypeError: max_sum_increasing_subseq() takes 3 positional arguments but 4 were given (0/3 tests passed) | 631 tokens | 6.58s
+llama setup A run 2 pass rate: 10/20
+Log saved to: logs/llama_setupA_run2.json
+Simple log saved to: logs/simple/llama_setupA_run2.json
+Loaded meta-llama/Llama-3.2-1B-Instruct
+llama | setup B | run 2 | task 309 -> PASS | 830 tokens | 5.08s
+llama | setup B | run 2 | task 77 -> FAIL: is_Diff(1212112) returned False, expected True (2/3 tests passed) | 913 tokens | 6.06s
+llama | setup B | run 2 | task 460 -> PASS | 996 tokens | 6.03s
+llama | setup B | run 2 | task 395 -> PASS | 1010 tokens | 7.40s
+llama | setup B | run 2 | task 168 -> FAIL: frequency([1,2,3], 4) crashed with KeyError: 4 (2/3 tests passed) | 922 tokens | 5.21s
+llama | setup B | run 2 | task 447 -> FAIL: cube_nums([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) returned [1, 8, 27, 64, 125, 216, 343, 729, 1000], expected [1, 8, 27, 64, 125, 216, 343, 512, 729, 1000] (2/3 tests passed) | 1106 tokens | 7.38s
+llama | setup B | run 2 | task 473 -> FAIL: tuple_intersection([(3, 4), (5, 6), (9, 10), (4, 5)] , [(5, 4), (3, 4), (6, 5), (9, 11)]) returned {(3, 4)}, expected {(4, 5), (5, 6), (3, 4)} (0/3 tests passed) | 1588 tokens | 11.65s
+llama | setup B | run 2 | task 16 -> FAIL: text_lowercase_underscore("aab_cbbbc") returned False, expected True (2/3 tests passed) | 861 tokens | 4.87s
+llama | setup B | run 2 | task 430 -> FAIL: parabola_directrix(5,3,2) crashed with TypeError: parabola_directrix() missing 1 required positional argument: 'y2' (0/3 tests passed) | 1135 tokens | 9.37s
+llama | setup B | run 2 | task 91 -> FAIL: find_substring(["red", "black", "white", "green", "orange"],"ack") returned False, expected True (1/3 tests passed) | 990 tokens | 5.96s
+llama | setup B | run 2 | task 165 -> FAIL: count_char_position("xbcefg") returned 6, expected 2 (0/3 tests passed) | 1132 tokens | 9.00s
+llama | setup B | run 2 | task 104 -> PASS | 1237 tokens | 7.98s
+llama | setup B | run 2 | task 99 -> PASS | 928 tokens | 5.99s
+llama | setup B | run 2 | task 135 -> FAIL: hexagonal_num(10) returned 145, expected 190 (0/3 tests passed) | 963 tokens | 7.04s
+llama | setup B | run 2 | task 399 -> PASS | 1292 tokens | 9.51s
+llama | setup B | run 2 | task 164 -> FAIL: are_equivalent(23, 47) returned False, expected True (2/3 tests passed) | 1024 tokens | 7.59s
+llama | setup B | run 2 | task 119 -> FAIL: search([1,1,2,2,3]) gave the wrong result (0/3 tests passed) | 1167 tokens | 9.14s
+llama | setup B | run 2 | task 141 -> FAIL: pancake_sort([15, 79, 25, 38, 69]) returned [15, 69, 25, 38], expected [15, 25, 38, 69, 79] (0/3 tests passed) | 1253 tokens | 9.54s
+llama | setup B | run 2 | task 445 -> FAIL: index_multiplication(((1, 3), (4, 5), (2, 9), (1, 10)),((6, 7), (3, 9), (1, 1), (7, 3)) ) crashed with TypeError: can't multiply sequence by non-int of type 'tuple' (0/3 tests passed) | 1424 tokens | 7.86s
+llama | setup B | run 2 | task 306 -> FAIL: max_sum_increasing_subseq([1, 101, 2, 3, 100, 4, 5 ], 7, 4, 6) crashed with TypeError: max_sum_increasing_subseq() takes 3 positional arguments but 4 were given (0/3 tests passed) | 1313 tokens | 9.05s
+llama setup B run 2 pass rate: 6/20
+Log saved to: logs/llama_setupB_run2.json
+Simple log saved to: logs/simple/llama_setupB_run2.json
+Loaded meta-llama/Llama-3.2-1B-Instruct
+llama | setup C | run 2 | task 309 -> FAIL: maximum(-1,-2) crashed with ValueError: Both inputs must be non-negative. (2/3 tests passed) | 641 tokens | 4.44s
+llama | setup C | run 2 | task 77 -> PASS | 868 tokens | 5.47s
+llama | setup C | run 2 | task 460 -> PASS | 864 tokens | 5.64s
+llama | setup C | run 2 | task 395 -> PASS | 893 tokens | 6.53s
+llama | setup C | run 2 | task 168 -> FAIL: frequency([1,2,3], 4) returned 3, expected 0 (0/3 tests passed) | 1102 tokens | 8.39s
+llama | setup C | run 2 | task 447 -> PASS | 1182 tokens | 8.88s
+llama | setup C | run 2 | task 473 -> FAIL: tuple_intersection([(3, 4), (5, 6), (9, 10), (4, 5)] , [(5, 4), (3, 4), (6, 5), (9, 11)]) returned (), expected {(4, 5), (5, 6), (3, 4)} (0/3 tests passed) | 1199 tokens | 6.12s
+llama | setup C | run 2 | task 16 -> FAIL: text_lowercase_underscore("aab_cbbbc") returned False, expected True (2/3 tests passed) | 990 tokens | 7.69s
+llama | setup C | run 2 | task 430 -> FAIL: parabola_directrix(5,3,2) returned 'x = -0.625', expected -198 (0/3 tests passed) | 1051 tokens | 8.07s
+llama | setup C | run 2 | task 91 -> PASS | 1158 tokens | 9.17s
+llama | setup C | run 2 | task 165 -> FAIL: count_char_position("xbcefg") crashed with TypeError: count_char_position() missing 2 required positional arguments: 'char_set' and 'position_set' (0/3 tests passed) | 1150 tokens | 9.55s
+llama | setup C | run 2 | task 104 -> FAIL: sort_sublists((["green", "orange"], ["black", "white"], ["white", "black", "orange"])) returned ['green orange', 'black white', 'black orange white'], expected [['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white']] (0/3 tests passed) | 1077 tokens | 6.30s
+llama | setup C | run 2 | task 99 -> PASS | 964 tokens | 6.77s
+llama | setup C | run 2 | task 135 -> FAIL: hexagonal_num(10) returned 145, expected 190 (0/3 tests passed) | 906 tokens | 6.44s
+llama | setup C | run 2 | task 399 -> FAIL: bitwise_xor((10, 4, 6, 9), (5, 2, 3, 3)) returned (1, 7), expected (15, 6, 5, 10) (0/3 tests passed) | 1253 tokens | 9.27s
+llama | setup C | run 2 | task 164 -> FAIL: are_equivalent(23, 47) returned False, expected True (2/3 tests passed) | 911 tokens | 7.62s
+llama | setup C | run 2 | task 119 -> FAIL: search([1,1,2,2,3]) returned 1, expected 3 (1/3 tests passed) | 984 tokens | 6.52s
+llama | setup C | run 2 | task 141 -> FAIL: pancake_sort([15, 79, 25, 38, 69]) returned [15], expected [15, 25, 38, 69, 79] (0/3 tests passed) | 1180 tokens | 9.49s
+llama | setup C | run 2 | task 445 -> FAIL: index_multiplication(((1, 3), (4, 5), (2, 9), (1, 10)),((6, 7), (3, 9), (1, 1), (7, 3)) ) crashed with TypeError: can't multiply sequence by non-int of type 'tuple' (0/3 tests passed) | 1478 tokens | 8.90s
+llama | setup C | run 2 | task 306 -> FAIL: max_sum_increasing_subseq([1, 101, 2, 3, 100, 4, 5 ], 7, 4, 6) crashed with TypeError: max_sum_increasing_subseq() takes 3 positional arguments but 4 were given (0/3 tests passed) | 1387 tokens | 10.44s
+llama setup C run 2 pass rate: 6/20
+Log saved to: logs/llama_setupC_run2.json
+Simple log saved to: logs/simple/llama_setupC_run2.json

@@ -1,0 +1,24 @@
+Loaded Qwen/Qwen2.5-Coder-1.5B-Instruct
+qwen | setup A | run 3 | task 309 -> PASS | 121 tokens | 0.95s
+qwen | setup A | run 3 | task 77 -> FAIL: is_Diff(1212112) returned False, expected True (2/3 tests passed) | 144 tokens | 0.76s
+qwen | setup A | run 3 | task 460 -> PASS | 170 tokens | 0.63s
+qwen | setup A | run 3 | task 395 -> PASS | 186 tokens | 1.72s
+qwen | setup A | run 3 | task 168 -> PASS | 149 tokens | 0.42s
+qwen | setup A | run 3 | task 447 -> PASS | 220 tokens | 0.52s
+qwen | setup A | run 3 | task 473 -> FAIL: tuple_intersection([(3, 4), (5, 6), (9, 10), (4, 5)] , [(5, 4), (3, 4), (6, 5), (9, 11)]) returned {(3, 4)}, expected {(4, 5), (5, 6), (3, 4)} (0/3 tests passed) | 349 tokens | 1.51s
+qwen | setup A | run 3 | task 16 -> PASS | 259 tokens | 3.17s
+qwen | setup A | run 3 | task 430 -> FAIL: parabola_directrix(5,3,2) returned -5.625, expected -198 (0/3 tests passed) | 153 tokens | 0.71s
+qwen | setup A | run 3 | task 91 -> FAIL: find_substring(["red", "black", "white", "green", "orange"],"ack") returned False, expected True (1/3 tests passed) | 162 tokens | 0.46s
+qwen | setup A | run 3 | task 165 -> PASS | 172 tokens | 1.12s
+qwen | setup A | run 3 | task 104 -> FAIL: sort_sublists((["green", "orange"], ["black", "white"], ["white", "black", "orange"])) returned [[['green', 'orange']], [['black', 'white']], [['black', 'orange', 'white']]], expected [['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white']] (0/3 tests passed) | 239 tokens | 0.79s
+qwen | setup A | run 3 | task 99 -> FAIL: decimal_to_binary(7) returned '0111', expected '111' (2/3 tests passed) | 142 tokens | 0.53s
+qwen | setup A | run 3 | task 135 -> FAIL: hexagonal_num(10) returned 280, expected 190 (0/3 tests passed) | 125 tokens | 0.53s
+qwen | setup A | run 3 | task 399 -> PASS | 260 tokens | 1.40s
+qwen | setup A | run 3 | task 164 -> FAIL: are_equivalent(23, 47) returned False, expected True (2/3 tests passed) | 175 tokens | 1.36s
+qwen | setup A | run 3 | task 119 -> FAIL: search([1,1,3,3,4,4,5,5,7,7,8]) returned 5, expected 8 (1/3 tests passed) | 212 tokens | 1.72s
+qwen | setup A | run 3 | task 141 -> PASS | 332 tokens | 3.07s
+qwen | setup A | run 3 | task 445 -> FAIL: index_multiplication(((1, 3), (4, 5), (2, 9), (1, 10)),((6, 7), (3, 9), (1, 1), (7, 3)) ) crashed with TypeError: can't multiply sequence by non-int of type 'tuple' (0/3 tests passed) | 381 tokens | 1.23s
+qwen | setup A | run 3 | task 306 -> FAIL: max_sum_increasing_subseq([1, 101, 2, 3, 100, 4, 5 ], 7, 4, 6) returned 6, expected 11 (0/3 tests passed) | 371 tokens | 3.23s
+qwen setup A run 3 pass rate: 9/20
+Log saved to: logs/qwen_setupA_run3.json
+Simple log saved to: logs/simple/qwen_setupA_run3.json

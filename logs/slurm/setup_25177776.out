@@ -1,0 +1,7 @@
+Setup C | run 1 | task 11 -> PASS | 1069 tokens | 14.26s
+Setup C | run 1 | task 12 -> FAIL | 1293 tokens | 12.81s
+Setup C | run 1 | task 14 -> FAIL | 940 tokens | 10.36s
+Setup C | run 1 | task 16 -> FAIL | 1071 tokens | 13.17s
+Setup C | run 1 | task 17 -> PASS | 693 tokens | 5.89s
+Setup C run 1 pass rate: 2/5
+Log saved to: logs/setupC_run1.jsonl

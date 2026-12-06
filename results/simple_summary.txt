@@ -1,0 +1,33 @@
+qwen   run 1    setup A :  45.0 %  9/20  |  GPU  1.31 s/task (  26.2 s total)  |  time  1.31 s/task (  26.2 s total)  |   216.1 tokens/task
+qwen   run 1    setup B :  60.0 %  12/20  |  GPU  9.07 s/task ( 181.4 s total)  |  time  9.07 s/task ( 181.5 s total)  |  1059.2 tokens/task
+qwen   run 1    setup C :  50.0 %  10/20  |  GPU 10.32 s/task ( 206.4 s total)  |  time 10.32 s/task ( 206.5 s total)  |  1142.3 tokens/task
+
+qwen   run 2    setup A :  45.0 %  9/20  |  GPU  1.31 s/task (  26.2 s total)  |  time  1.31 s/task (  26.2 s total)  |   216.1 tokens/task
+qwen   run 2    setup B :  60.0 %  12/20  |  GPU  9.22 s/task ( 184.3 s total)  |  time  9.22 s/task ( 184.4 s total)  |  1059.2 tokens/task
+qwen   run 2    setup C :  50.0 %  10/20  |  GPU 10.36 s/task ( 207.1 s total)  |  time 10.36 s/task ( 207.2 s total)  |  1142.3 tokens/task
+
+qwen   run 3    setup A :  45.0 %  9/20  |  GPU  1.30 s/task (  26.0 s total)  |  time  1.30 s/task (  26.1 s total)  |   216.1 tokens/task
+qwen   run 3    setup B :  60.0 %  12/20  |  GPU  9.22 s/task ( 184.5 s total)  |  time  9.23 s/task ( 184.6 s total)  |  1059.2 tokens/task
+qwen   run 3    setup C :  50.0 %  10/20  |  GPU 10.20 s/task ( 204.1 s total)  |  time 10.21 s/task ( 204.2 s total)  |  1142.3 tokens/task
+
+qwen   ALL runs setup A :  45.0 %  27/60 (identical in 3 runs)  |  GPU  1.31 s/task (  78.4 s total)  |  time  1.31 s/task (  78.5 s total)  |   216.1 tokens/task
+qwen   ALL runs setup B :  60.0 %  36/60 (identical in 3 runs)  |  GPU  9.17 s/task ( 550.2 s total)  |  time  9.18 s/task ( 550.5 s total)  |  1059.2 tokens/task
+qwen   ALL runs setup C :  50.0 %  30/60 (identical in 3 runs)  |  GPU 10.29 s/task ( 617.6 s total)  |  time 10.30 s/task ( 617.9 s total)  |  1142.3 tokens/task
+
+------------------------------------------------------------
+
+llama  run 1    setup A :  50.0 %  10/20  |  GPU  0.83 s/task (  16.6 s total)  |  time  0.83 s/task (  16.6 s total)  |   236.8 tokens/task
+llama  run 1    setup B :  35.0 %  7/20  |  GPU  7.12 s/task ( 142.4 s total)  |  time  7.12 s/task ( 142.5 s total)  |  1303.3 tokens/task
+llama  run 1    setup C :  25.0 %  5/20  |  GPU  6.23 s/task ( 124.6 s total)  |  time  6.24 s/task ( 124.7 s total)  |  1084.0 tokens/task
+
+llama  run 2    setup A :  50.0 %  10/20  |  GPU  0.86 s/task (  17.1 s total)  |  time  0.86 s/task (  17.2 s total)  |   236.8 tokens/task
+llama  run 2    setup B :  35.0 %  7/20  |  GPU  7.12 s/task ( 142.3 s total)  |  time  7.12 s/task ( 142.4 s total)  |  1303.3 tokens/task
+llama  run 2    setup C :  25.0 %  5/20  |  GPU  6.14 s/task ( 122.8 s total)  |  time  6.15 s/task ( 122.9 s total)  |  1084.0 tokens/task
+
+llama  run 3    setup A :  50.0 %  10/20  |  GPU  0.85 s/task (  16.9 s total)  |  time  0.85 s/task (  17.0 s total)  |   236.8 tokens/task
+llama  run 3    setup B :  35.0 %  7/20  |  GPU  7.22 s/task ( 144.4 s total)  |  time  7.22 s/task ( 144.5 s total)  |  1303.3 tokens/task
+llama  run 3    setup C :  25.0 %  5/20  |  GPU  6.19 s/task ( 123.8 s total)  |  time  6.20 s/task ( 123.9 s total)  |  1084.0 tokens/task
+
+llama  ALL runs setup A :  50.0 %  30/60 (identical in 3 runs)  |  GPU  0.84 s/task (  50.6 s total)  |  time  0.85 s/task (  50.8 s total)  |   236.8 tokens/task
+llama  ALL runs setup B :  35.0 %  21/60 (identical in 3 runs)  |  GPU  7.15 s/task ( 429.1 s total)  |  time  7.16 s/task ( 429.4 s total)  |  1303.3 tokens/task
+llama  ALL runs setup C :  25.0 %  15/60 (identical in 3 runs)  |  GPU  6.19 s/task ( 371.3 s total)  |  time  6.19 s/task ( 371.5 s total)  |  1084.0 tokens/task

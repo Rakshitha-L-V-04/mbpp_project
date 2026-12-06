@@ -1,0 +1,7 @@
+model,setup,setup_name,pass@1 %,passed,attempts,vs A (pts),runs,tasks/run,passed/run,same in all runs,GPU s/task,tokens/task
+qwen,A,Single agent,45.0,27,60,,3,20,9.0,yes,1.31,216
+qwen,B,Plan then code,60.0,36,60,15.0,3,20,12.0,yes,9.17,1059
+qwen,C,Planner + coder team,50.0,30,60,5.0,3,20,10.0,yes,10.29,1142
+llama,A,Single agent,50.0,30,60,,3,20,10.0,yes,0.84,237
+llama,B,Plan then code,35.0,21,60,-15.0,3,20,7.0,yes,7.15,1303
+llama,C,Planner + coder team,25.0,15,60,-25.0,3,20,5.0,yes,6.19,1084

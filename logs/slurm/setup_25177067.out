@@ -1,0 +1,178 @@
+============================================================
+Setup B | Task 11 -> PASS
+Calls: 2 | Tokens: 902 | Seconds: 10.1
+Plan:
+To solve the problem of removing the first and last occurrences of a given character from a string in Python, we can follow these steps:
+
+1. Identify the first occurrence of the character and remove it.
+2. Reverse the string and identify the second occurrence of the character (if it exists).
+3. Remove the second occurrence if it is found.
+4. Reverse the string again to get the original order.
+
+Here's the Python function that implements this logic:
+
+```python
+def remove_Occ(s, char):
+    # Step 1: Find the first occurrence and remove it
+    index = s.find(char)
+    if index != -1:
+        s = s[:index] + s[index+1:]
+    
+    # Step 2: Reverse the string and find the second occurrence
+    reversed_s = s[::-1]
+    second_index = reversed_s.find(char)
+    if second_index != -1:
+        second_index = len(reversed_s) - second_index - 1  # Convert to 0-based index
+        s = s[:second_index] + s[second_index+1:]
+    
+    return s
+
+# Test cases
+assert remove_Occ("hello", "l") == "heo"
+assert remove_Occ("abcda",
+Code:
+def remove_Occ(s, char):
+    # Step 1: Find the first occurrence and remove it
+    index = s.find(char)
+    if index != -1:
+        s = s[:index] + s[index+1:]
+    
+    # Step 2: Reverse the string and find the second occurrence
+    reversed_s = s[::-1]
+    second_index = reversed_s.find(char)
+    if second_index != -1:
+        second_index = len(reversed_s) - second_index - 1  # Convert to 0-based index
+        s = s[:second_index] + s[second_index+1:]
+    
+    return s
+============================================================
+Setup B | Task 12 -> PASS
+Calls: 2 | Tokens: 939 | Seconds: 5.62
+Plan:
+To solve this problem, we can use Python's built-in `sorted()` function along with a lambda function as the key argument. The lambda function will calculate the sum of each row and then sort the matrix based on these sums.
+
+Here's a step-by-step plan:
+
+1. Initialize an empty list called `result` to store the sorted matrix.
+2. Use the `sorted()` function on the input matrix with the `key` argument set to a lambda function that takes a row and returns the sum of its elements.
+3. Append each row from the sorted list to the `result` list.
+4. Return the `result` list.
+
+Here's the implementation of the function:
+
+```python
+def sort_matrix(matrix):
+    # Sort the matrix based on the sum of each row
+    result = sorted(matrix, key=lambda x: sum(x))
+    return result
+```
+
+This function will correctly sort the given matrix in ascending order according to the sum of its rows.
+Code:
+def sort_matrix(matrix):
+    # Sort the matrix based on the sum of each row
+    result = sorted(matrix, key=lambda x: sum(x))
+    return result
+============================================================
+Setup B | Task 14 -> FAIL
+Calls: 2 | Tokens: 959 | Seconds: 10.59
+Plan:
+To solve this problem, you need to calculate the area of the base triangle and then multiply it by the height (or length in this case) of the prism. The area of the base triangle can be calculated using Heron's formula or by directly using the formula for the area of an isosceles triangle. Once you have the area of the base and the height, you can simply multiply them to get the volume of the prism.
+
+Here's a step-by-step plan:
+
+1. Calculate the semi-perimeter of the base triangle: \( s = \frac{a + b + c}{2} \), where \( a \), \( b \), and \( c \) are the lengths of the sides of the triangle.
+2. Use Heron's formula to calculate the area of the base triangle: \( A = \sqrt{s(s-a)(s-b)(s-c)} \).
+3. Multiply the area of the base triangle by the height (length of the prism) to get the volume of the prism: \( V = A \times h \).
+
+Now that you have the plan, you can implement the code to find the volume of a triangular prism. Here's the code:
+```python
+import math
+
+def find_Volume(a, b
+Code:
+import math
+
+def find_Volume(a, b, c):
+    # Calculate the semi-perimeter of the base triangle
+    s = (a + b + c) / 2
+    
+    # Calculate the area of the base triangle using Heron's formula
+    area = math.sqrt(s * (s - a) * (s - b) * (s - c))
+    
+    # Calculate the volume of the prism
+    V = area * c
+    
+    return V
+Error: Traceback (most recent call last):
+  File "/tmp/25177067.0.tmpdir/tmpu4qg7mc3.py", line 15, in <module>
+    assert find_Volume(10,8,6) == 240
+AssertionError
+
+============================================================
+Setup B | Task 16 -> FAIL
+Calls: 2 | Tokens: 879 | Seconds: 8.48
+Plan:
+To solve this problem, we can iterate through each character in the input string. If we encounter a letter followed by an underscore, we will check if both characters are lowercase. If they are, we will return True. Otherwise, if we reach the end of the string without finding such a pattern, we will return False.
+
+Here's the Python function implementing this logic:
+
+```python
+def text_lowercase_underscore(text):
+    # Iterate through each character in the string
+    for i in range(len(text) - 1):
+        # Check if the current character is lowercase
+        if text[i].islower():
+            # Check if the next character is an underscore
+            if text[i + 1] == '_':
+                # Return True if both conditions are met
+                return True
+    # Return False if no such pattern is found
+    return False
+```
+
+This function works as follows:
+
+1. We initialize a loop that iterates through each character in the string up to the second last character (since there must be at least one character before the last character to have a character followed by an underscore).
+
+2. For each character, we use the `islower()` method to check if it is a lowercase letter.
+
+3. If the current character is
+Code:
+def text_lowercase_underscore(text):
+    # Iterate through each character in the string
+    for i in range(len(text) - 1):
+        # Check if the current character is lowercase
+        if text[i].islower():
+            # Check if the next character is an underscore
+            if text[i + 1] == '_':
+                # Return True if both conditions are met
+                return True
+    # Return False if no such pattern is found
+    return False
+Error: Traceback (most recent call last):
+  File "/tmp/25177067.0.tmpdir/tmp2feybl20.py", line 14, in <module>
+    assert text_lowercase_underscore("aab_Abbbc")==(False)
+AssertionError
+
+============================================================
+Setup B | Task 17 -> PASS
+Calls: 2 | Tokens: 521 | Seconds: 4.37
+Plan:
+To determine the perimeter of a square, we need to understand that a square has four equal sides. Therefore, if we know the length of one side, we can simply multiply it by 4 to get the perimeter.
+
+Here's a step-by-step plan:
+
+1. Define the function `square_perimeter` that takes one parameter, `side_length`.
+2. Inside the function, calculate the perimeter by multiplying the `side_length` by 4.
+3. Return the calculated perimeter.
+
+This is the complete plan without writing any code.
+Code:
+def square_perimeter(side_length):
+    # Calculate the perimeter of the square
+    perimeter = 4 * side_length
+    # Return the calculated perimeter
+    return perimeter
+============================================================
+Setup B pass rate: 3/5

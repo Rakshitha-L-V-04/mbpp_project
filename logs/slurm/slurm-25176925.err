@@ -1,0 +1,3 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+/var/spool/slurmd/job25176925/slurm_script: line 14: 180928 Killed                  python test_generate.py
+[2026-11-15T22:32:11.897] error: Detected 1 oom_kill event in StepId=25176925.batch. Some of the step tasks have been OOM Killed.

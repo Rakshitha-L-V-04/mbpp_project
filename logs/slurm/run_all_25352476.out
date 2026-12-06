@@ -1,0 +1,48 @@
+Loaded Qwen/Qwen2.5-Coder-1.5B-Instruct
+qwen | setup A | run 1 | task 11 -> PASS | 3/3 tests | 215 tokens | 4.59s
+qwen | setup A | run 1 | task 12 -> PASS | 3/3 tests | 265 tokens | 1.12s
+qwen | setup A | run 1 | task 14 -> PASS | 3/3 tests | 129 tokens | 0.81s
+qwen | setup A | run 1 | task 16 -> PASS | 3/3 tests | 259 tokens | 4.36s
+qwen | setup A | run 1 | task 17 -> PASS | 3/3 tests | 108 tokens | 0.59s
+qwen setup A run 1 pass rate: 5/5
+Log saved to: logs/qwen_setupA_run1.jsonl
+Loaded Qwen/Qwen2.5-Coder-1.5B-Instruct
+qwen | setup B | run 1 | task 11 -> FAIL (runtime_error) | 0/3 tests | 1034 tokens | 15.11s
+qwen | setup B | run 1 | task 12 -> PASS | 3/3 tests | 1193 tokens | 12.28s
+qwen | setup B | run 1 | task 14 -> FAIL (wrong_answer) | 0/3 tests | 885 tokens | 10.64s
+qwen | setup B | run 1 | task 16 -> FAIL (wrong_answer) | 2/3 tests | 824 tokens | 9.00s
+qwen | setup B | run 1 | task 17 -> PASS | 3/3 tests | 534 tokens | 4.95s
+qwen setup B run 1 pass rate: 2/5
+Log saved to: logs/qwen_setupB_run1.jsonl
+Loaded Qwen/Qwen2.5-Coder-1.5B-Instruct
+qwen | setup C | run 1 | task 11 -> PASS | 3/3 tests | 1069 tokens | 16.50s
+qwen | setup C | run 1 | task 12 -> FAIL (syntax_error) | 0/3 tests | 1293 tokens | 15.48s
+qwen | setup C | run 1 | task 14 -> FAIL (load_error) | 0/3 tests | 926 tokens | 12.17s
+qwen | setup C | run 1 | task 16 -> FAIL (load_error) | 0/3 tests | 1071 tokens | 15.96s
+qwen | setup C | run 1 | task 17 -> PASS | 3/3 tests | 693 tokens | 7.28s
+qwen setup C run 1 pass rate: 2/5
+Log saved to: logs/qwen_setupC_run1.jsonl
+Loaded meta-llama/Llama-3.2-1B-Instruct
+llama | setup A | run 1 | task 11 -> FAIL (wrong_answer) | 2/3 tests | 306 tokens | 3.54s
+llama | setup A | run 1 | task 12 -> FAIL (load_error) | 0/3 tests | 510 tokens | 4.41s
+llama | setup A | run 1 | task 14 -> FAIL (load_error) | 0/3 tests | 319 tokens | 3.37s
+llama | setup A | run 1 | task 16 -> FAIL (wrong_answer) | 1/3 tests | 157 tokens | 0.48s
+llama | setup A | run 1 | task 17 -> PASS | 3/3 tests | 174 tokens | 1.15s
+llama setup A run 1 pass rate: 1/5
+Log saved to: logs/llama_setupA_run1.jsonl
+Loaded meta-llama/Llama-3.2-1B-Instruct
+llama | setup B | run 1 | task 11 -> FAIL (wrong_answer) | 1/3 tests | 989 tokens | 7.82s
+llama | setup B | run 1 | task 12 -> FAIL (load_error) | 0/3 tests | 1323 tokens | 8.76s
+llama | setup B | run 1 | task 14 -> FAIL (load_error) | 0/3 tests | 984 tokens | 7.33s
+llama | setup B | run 1 | task 16 -> FAIL (load_error) | 0/3 tests | 1031 tokens | 7.89s
+llama | setup B | run 1 | task 17 -> PASS | 3/3 tests | 897 tokens | 6.91s
+llama setup B run 1 pass rate: 1/5
+Log saved to: logs/llama_setupB_run1.jsonl
+Loaded meta-llama/Llama-3.2-1B-Instruct
+llama | setup C | run 1 | task 11 -> FAIL (load_error) | 0/3 tests | 1126 tokens | 10.18s
+llama | setup C | run 1 | task 12 -> FAIL (load_error) | 0/3 tests | 1430 tokens | 10.62s
+llama | setup C | run 1 | task 14 -> FAIL (load_error) | 0/3 tests | 1292 tokens | 12.60s
+llama | setup C | run 1 | task 16 -> FAIL (wrong_answer) | 1/3 tests | 1025 tokens | 7.90s
+llama | setup C | run 1 | task 17 -> PASS | 3/3 tests | 604 tokens | 4.63s
+llama setup C run 1 pass rate: 1/5
+Log saved to: logs/llama_setupC_run1.jsonl

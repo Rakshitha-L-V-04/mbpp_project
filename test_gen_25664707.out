@@ -1,0 +1,84 @@
+Loaded Qwen/Qwen2.5-Coder-1.5B-Instruct
+model defaults: GenerationConfig {
+  "bos_token_id": 151643,
+  "do_sample": true,
+  "eos_token_id": [
+    151645,
+    151643
+  ],
+  "pad_token_id": 151643,
+  "repetition_penalty": 1.1,
+  "temperature": 0.7,
+  "top_k": 20,
+  "top_p": 0.8
+}
+
+used instead: {'do_sample': False, 'temperature': None, 'top_p': None, 'top_k': None, 'repetition_penalty': 1.0}
+```python
+def add_numbers(a, b):
+    """
+    This function takes two numbers as input and returns their sum.
+    
+    Parameters:
+    a (int/float): The first number.
+    b (int/float): The second number.
+    
+    Returns:
+    int/float: The sum of the two numbers.
+    """
+    return a + b
+```
+---
+model: Qwen/Qwen2.5-Coder-1.5B-Instruct
+prompt tokens: 38
+completion tokens: 77
+seconds: 3.42
+cut off: False
+============================================================
+Loaded meta-llama/Llama-3.2-1B-Instruct
+model defaults: GenerationConfig {
+  "bos_token_id": 128000,
+  "do_sample": true,
+  "eos_token_id": [
+    128001,
+    128008,
+    128009
+  ],
+  "temperature": 0.6,
+  "top_p": 0.9
+}
+
+used instead: {'do_sample': False, 'temperature': None, 'top_p': None, 'top_k': None, 'repetition_penalty': 1.0}
+## Adding Two Numbers in Python
+
+Here's a simple Python function that adds two numbers together:
+
+```python
+def add_numbers(num1, num2):
+    """
+    Adds two numbers together.
+
+    Args:
+        num1 (float): The first number to add.
+        num2 (float): The second number to add.
+
+    Returns:
+        float: The sum of num1 and num2.
+    """
+    return num1 + num2
+
+# Example usage:
+num1 = 10
+num2 = 5
+result = add_numbers(num1, num2)
+print(f"The sum of {num1} and {num2} is: {result}")
+```
+
+This function takes two arguments, `num1` and `num2`, and returns their sum. The function is well-documented with a docstring that explains what it does, what arguments it takes, and what it returns. The example usage shows how to call the function with two numbers and print the result.
+---
+model: meta-llama/Llama-3.2-1B-Instruct
+prompt tokens: 44
+completion tokens: 202
+seconds: 3.44
+cut off: False
+============================================================

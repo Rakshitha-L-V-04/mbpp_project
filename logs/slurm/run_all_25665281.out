@@ -1,0 +1,312 @@
+Loaded meta-llama/Llama-3.2-1B-Instruct
+llama | setup A | run 10 | task 309 -> PASS | 138 tokens | 1.82s
+llama | setup A | run 10 | task 77 -> FAIL: is_Diff (12345) returned True, expected False (0/3 tests passed) | 145 tokens | 0.29s
+llama | setup A | run 10 | task 460 -> PASS | 188 tokens | 0.30s
+llama | setup A | run 10 | task 395 -> PASS | 208 tokens | 1.03s
+llama | setup A | run 10 | task 168 -> PASS | 171 tokens | 0.23s
+llama | setup A | run 10 | task 447 -> PASS | 212 tokens | 0.30s
+llama | setup A | run 10 | task 473 -> FAIL: tuple_intersection([(3, 4), (5, 6), (9, 10), (4, 5)] , [(5, 4), (3, 4), (6, 5), (9, 11)]) crashed with TypeError: tuple_intersection() takes 1 positional argument but 2 were given (0/3 tests passed) | 325 tokens | 0.42s
+llama | setup A | run 10 | task 16 -> PASS | 172 tokens | 0.42s
+llama | setup A | run 10 | task 430 -> FAIL: parabola_directrix(5,3,2) returned -0.05, expected -198 (0/3 tests passed) | 165 tokens | 0.37s
+llama | setup A | run 10 | task 91 -> FAIL: find_substring(["red", "black", "white", "green", "orange"],"ack") returned False, expected True (1/3 tests passed) | 254 tokens | 1.20s
+llama | setup A | run 10 | task 165 -> FAIL: count_char_position("xbcefg") returned 6, expected 2 (0/3 tests passed) | 225 tokens | 1.08s
+llama | setup A | run 10 | task 104 -> PASS | 255 tokens | 0.37s
+llama | setup A | run 10 | task 99 -> PASS | 151 tokens | 0.25s
+llama | setup A | run 10 | task 135 -> PASS | 184 tokens | 0.88s
+llama | setup A | run 10 | task 399 -> FAIL: bitwise_xor((10, 4, 6, 9), (5, 2, 3, 3)) crashed with TypeError: unsupported operand type(s) for ^=: 'tuple' and 'tuple' (0/3 tests passed) | 245 tokens | 0.48s
+llama | setup A | run 10 | task 164 -> FAIL: are_equivalent(36, 57) returned True, expected False (1/3 tests passed) | 204 tokens | 0.96s
+llama | setup A | run 10 | task 119 -> PASS | 222 tokens | 0.85s
+llama | setup A | run 10 | task 141 -> FAIL: pancake_sort([15, 79, 25, 38, 69]) returned [2, 2, 2, 2, 1], expected [15, 25, 38, 69, 79] (0/3 tests passed) | 282 tokens | 1.25s
+llama | setup A | run 10 | task 445 -> FAIL: index_multiplication(((1, 3), (4, 5), (2, 9), (1, 10)),((6, 7), (3, 9), (1, 1), (7, 3)) ) crashed with TypeError: can't multiply sequence by non-int of type 'tuple' (0/3 tests passed) | 360 tokens | 0.47s
+llama | setup A | run 10 | task 306 -> FAIL: max_sum_increasing_subseq([1, 101, 2, 3, 100, 4, 5 ], 7, 4, 6) crashed with TypeError: max_sum_increasing_subseq() takes 3 positional arguments but 4 were given (0/3 tests passed) | 631 tokens | 5.40s
+llama | setup A | run 10 | task 446 -> PASS | 226 tokens | 0.41s
+llama | setup A | run 10 | task 452 -> FAIL: loss_amount(1500,1200) returned 300, expected 0 (2/3 tests passed) | 152 tokens | 0.29s
+llama | setup A | run 10 | task 172 -> PASS | 191 tokens | 0.26s
+llama | setup A | run 10 | task 408 -> FAIL: k_smallest_pairs([1,3,7],[2,4,6],2) returned [(1, 4), (3, 2)], expected [[1, 2], [1, 4]] (0/3 tests passed) | 419 tokens | 2.68s
+llama | setup A | run 10 | task 479 -> PASS | 141 tokens | 0.26s
+llama | setup A | run 10 | task 478 -> PASS | 148 tokens | 0.33s
+llama | setup A | run 10 | task 429 -> FAIL: and_tuples((10, 4, 6, 9), (5, 2, 3, 3)) returned ((10, 5), (4, 2), (6, 3), (9, 3)), expected (0, 0, 2, 1) (0/3 tests passed) | 245 tokens | 0.46s
+llama | setup A | run 10 | task 242 -> PASS | 133 tokens | 0.22s
+llama | setup A | run 10 | task 103 -> FAIL: eulerian_num(3, 1) returned 1, expected 4 (0/3 tests passed) | 168 tokens | 0.50s
+llama | setup A | run 10 | task 468 -> FAIL: max_product([3, 100, 4, 5, 150, 6]) returned 180000000, expected 3000 (0/3 tests passed) | 417 tokens | 3.25s
+llama | setup A | run 10 | task 269 -> PASS | 126 tokens | 0.21s
+llama | setup A | run 10 | task 264 -> FAIL: dog_age(12) returned 84, expected 61 (0/3 tests passed) | 131 tokens | 0.25s
+llama | setup A | run 10 | task 404 -> PASS | 138 tokens | 0.25s
+llama | setup A | run 10 | task 232 -> PASS | 272 tokens | 0.32s
+llama | setup A | run 10 | task 471 -> PASS | 192 tokens | 0.54s
+llama | setup A | run 10 | task 475 -> FAIL: sort_counter({'Math':81, 'Physics':83, 'Chemistry':87}) returned [('Math', 81), ('Physics', 83), ('Chemistry', 87)], expected [('Chemistry', 87), ('Physics', 83), ('Math', 81)] (0/3 tests passed) | 233 tokens | 0.33s
+llama | setup A | run 10 | task 129 -> FAIL: magic_square_test([[7, 12, 1, 14], [2, 13, 8, 11], [16, 3, 10, 5], [9, 6, 15, 4]]) returned False, expected True (1/3 tests passed) | 260 tokens | 0.67s
+llama | setup A | run 10 | task 444 -> FAIL: trim_tuple([(5, 3, 2, 1, 4), (3, 4, 9, 2, 1),(9, 1, 2, 3, 5), (4, 8, 2, 1, 7)], 2) returned [((5, 3), (3, 2), (2, 1), (1, 4)), ((3, 4), (4, 9), (9, 2), (2, 1)), ((9, 1), (1, 2), (2, 3), (3, 5)), ((4, 8), (8, 2), (2, 1), (1, 7))], expected '[(2,), (9,), (2,), (2,)]' (0/3 tests passed) | 394 tokens | 0.52s
+llama | setup A | run 10 | task 171 -> PASS | 200 tokens | 0.95s
+llama | setup A | run 10 | task 409 -> PASS | 224 tokens | 0.64s
+llama | setup A | run 10 | task 228 -> FAIL: all_Bits_Set_In_The_Given_Range(4,1,2) returned False, expected True (1/3 tests passed) | 280 tokens | 1.63s
+llama | setup A | run 10 | task 108 -> PASS | 480 tokens | 0.42s
+llama | setup A | run 10 | task 249 -> PASS | 250 tokens | 0.40s
+llama | setup A | run 10 | task 265 -> FAIL: list_split(['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n'],3) returned [['a', 'b', 'c'], ['d', 'e', 'f'], ['g', 'h', 'i'], ['j', 'k', 'l'], ['m', 'n']], expected [['a', 'd', 'g', 'j', 'm'], ['b', 'e', 'h', 'k', 'n'], ['c', 'f', 'i', 'l']] (0/3 tests passed) | 330 tokens | 0.44s
+llama | setup A | run 10 | task 160 -> FAIL: find_solution(2, 3, 7) returned (-10, 9), expected (2, 1) (1/3 tests passed) | 215 tokens | 0.80s
+llama | setup A | run 10 | task 280 -> PASS | 266 tokens | 0.57s
+llama | setup A | run 10 | task 20 -> FAIL: is_woodall(383) returned False, expected True (2/3 tests passed) | 145 tokens | 0.30s
+llama | setup A | run 10 | task 227 -> PASS | 149 tokens | 0.33s
+llama | setup A | run 10 | task 398 -> FAIL: sum_of_digits([10,2,56]) gave the wrong result (0/3 tests passed) | 177 tokens | 0.45s
+llama | setup A | run 10 | task 224 -> PASS | 156 tokens | 0.29s
+llama | setup A | run 10 | task 463 -> PASS | 374 tokens | 2.80s
+llama | setup A | run 10 | task 476 -> PASS | 157 tokens | 0.26s
+llama | setup A | run 10 | task 235 -> FAIL: even_bit_set_number(10) returned 15, expected 10 (1/3 tests passed) | 147 tokens | 0.30s
+llama | setup A | run 10 | task 74 -> FAIL: is_samepatterns(["red","green","green"], ["a", "b", "b"]) returned False, expected True (2/3 tests passed) | 187 tokens | 0.42s
+llama | setup A | run 10 | task 143 -> FAIL: find_lists(([9, 8, 7, 6, 5, 4, 3, 2, 1])) returned 9, expected 1 (2/3 tests passed) | 195 tokens | 0.21s
+llama | setup A | run 10 | task 259 -> FAIL: maximize_elements(((1, 3), (4, 5), (2, 9), (1, 10)), ((6, 7), (3, 9), (1, 1), (7, 3))) returned ((1, 1), (1, 3), (1, 10), (2, 9), (3, 9), (4, 5), (6, 7), (7, 3)), expected ((6, 7), (4, 9), (2, 9), (7, 10)) (0/3 tests passed) | 352 tokens | 0.54s
+llama | setup A | run 10 | task 461 -> FAIL: upper_ctr('PYthon') returned 2, expected 1 (1/3 tests passed) | 146 tokens | 0.33s
+llama | setup A | run 10 | task 272 -> PASS | 253 tokens | 0.31s
+llama | setup A | run 10 | task 432 -> FAIL: median_trapezium(15,25,35) returned 25, expected 20 (0/3 tests passed) | 166 tokens | 0.40s
+llama | setup A | run 10 | task 453 -> PASS | 176 tokens | 0.72s
+llama | setup A | run 10 | task 401 -> FAIL: add_nested_tuples(((1, 3), (4, 5), (2, 9), (1, 10)), ((6, 7), (3, 9), (1, 1), (7, 3))) returned [(1, 3, 6, 7), (4, 5, 3, 9), (2, 9, 1, 1), (1, 10, 7, 3)], expected ((7, 10), (7, 14), (3, 10), (8, 13)) (0/3 tests passed) | 358 tokens | 0.47s
+llama | setup A | run 10 | task 278 -> FAIL: count_first_elements((1, 5, 7, (4, 6), 10) ) returned 5, expected 3 (0/3 tests passed) | 228 tokens | 0.71s
+llama | setup A | run 10 | task 90 -> PASS | 153 tokens | 0.29s
+llama | setup A | run 10 | task 462 -> FAIL: combinations_list(['orange', 'red', 'green', 'blue']) returned [['orange', 'red', 'green', 'blue'], ['orange', 'red', 'blue', 'green'], ['orange', 'green', 'red', 'blue'], ['orange', 'green', 'blue', 'red'], ['orange', 'blue', 'red', 'green'], ['orange', 'blue', 'green', 'red'], ['red', 'orange', 'green', 'blue'], ['red', 'orange', 'blue', 'green'], ['red', 'gr...(truncated), expected [[], ['orange'], ['red'], ['red', 'orange'], ['green'], ['green', 'orange'], ['green', 'red'], ['green', 'red', 'orange'], ['blue'], ['blue', 'orange'], ['blue', 'red'], ['blue', 'red', 'orange'], ['blue', 'green'], ['blue', 'green', 'orange'], ['blue', 'green', 'red'], ['blue', 'green', 'red', 'ora...(truncated) (0/3 tests passed) | 994 tokens | 1.04s
+llama | setup A | run 10 | task 413 -> FAIL: extract_nth_element([('Greyson Fulton', 98, 99), ('Brady Kent', 97, 96), ('Wyatt Knott', 91, 94), ('Beau Turnbull', 94, 98)] ,0) returned [99, 96, 94, 98], expected ['Greyson Fulton', 'Brady Kent', 'Wyatt Knott', 'Beau Turnbull'] (0/3 tests passed) | 331 tokens | 0.56s
+llama | setup A | run 10 | task 293 -> PASS | 166 tokens | 0.39s
+llama | setup A | run 10 | task 256 -> PASS | 234 tokens | 1.32s
+llama | setup A | run 10 | task 222 -> PASS | 183 tokens | 0.37s
+llama | setup A | run 10 | task 69 -> FAIL: is_sublist([2,4,3,5,7],[4,3]) returned False, expected True (2/3 tests passed) | 174 tokens | 0.29s
+llama | setup A | run 10 | task 474 -> PASS | 149 tokens | 0.30s
+llama | setup A | run 10 | task 441 -> PASS | 180 tokens | 0.84s
+llama | setup A | run 10 | task 86 -> FAIL: centered_hexagonal_number(10) returned 190, expected 271 (0/3 tests passed) | 146 tokens | 0.33s
+llama | setup A | run 10 | task 56 -> FAIL: check(70) returned True, expected False (1/3 tests passed) | 142 tokens | 0.34s
+llama | setup A | run 10 | task 287 -> FAIL: square_Sum(2) returned 4, expected 20 (0/3 tests passed) | 167 tokens | 0.50s
+llama | setup A | run 10 | task 292 -> PASS | 143 tokens | 0.23s
+llama | setup A | run 10 | task 75 -> PASS | 273 tokens | 0.67s
+llama | setup A | run 10 | task 282 -> PASS | 176 tokens | 0.44s
+llama | setup A | run 10 | task 82 -> PASS | 191 tokens | 0.41s
+llama | setup A | run 10 | task 448 -> FAIL: cal_sum(9) crashed with ZeroDivisionError: integer division or modulo by zero (0/3 tests passed) | 273 tokens | 2.10s
+llama | setup A | run 10 | task 140 -> PASS | 267 tokens | 0.36s
+llama | setup A | run 10 | task 392 -> FAIL: get_max_sum(60) crashed with RecursionError: maximum recursion depth exceeded (0/3 tests passed) | 202 tokens | 0.66s
+llama | setup A | run 10 | task 295 -> PASS | 145 tokens | 0.43s
+llama | setup A | run 10 | task 284 -> PASS | 179 tokens | 0.32s
+llama | setup A | run 10 | task 57 -> PASS | 174 tokens | 0.38s
+llama | setup A | run 10 | task 388 -> FAIL: highest_Power_of_2(10) returned 16, expected 8 (0/3 tests passed) | 186 tokens | 0.65s
+llama | setup A | run 10 | task 116 -> PASS | 152 tokens | 0.30s
+llama | setup A | run 10 | task 299 -> FAIL: max_aggregate([('Juan Whelan',90),('Sabah Colley',88),('Peter Nichols',7),('Juan Whelan',122),('Sabah Colley',84)]) crashed with TypeError: unsupported operand type(s) for +: 'int' and 'str' (0/3 tests passed) | 262 tokens | 0.34s
+llama | setup A | run 10 | task 405 -> PASS | 227 tokens | 0.29s
+llama | setup A | run 10 | task 237 -> FAIL: check_occurences([(3, 1), (1, 3), (2, 5), (5, 2), (6, 3)] ) returned {3: 1, 1: 3, 2: 5, 5: 2, 6: 3}, expected {(1, 3): 2, (2, 5): 2, (3, 6): 1} (0/3 tests passed) | 324 tokens | 0.26s
+llama | setup A | run 10 | task 17 -> PASS | 139 tokens | 0.27s
+llama | setup A | run 10 | task 305 -> FAIL: start_withp(["Python PHP", "Java JavaScript", "c c++"]) returned 'c c++', expected ('Python', 'PHP') (0/3 tests passed) | 180 tokens | 0.34s
+llama | setup A | run 10 | task 126 -> FAIL: sum(10,15) crashed with TypeError: 'int' object is not iterable (0/3 tests passed) | 209 tokens | 1.14s
+llama | setup A | run 10 | task 279 -> FAIL: is_num_decagonal(7) returned 151, expected 175 (1/3 tests passed) | 171 tokens | 0.67s
+llama | setup A | run 10 | task 267 -> FAIL: square_Sum(2) returned 1, expected 10 (0/3 tests passed) | 164 tokens | 0.42s
+llama | setup A | run 10 | task 131 -> FAIL: reverse_vowels("Python") returned 'Pothyn', expected 'Python' (2/3 tests passed) | 251 tokens | 1.60s
+llama | setup A | run 10 | task 434 -> FAIL: text_match_one("abba") returned False, expected True (2/3 tests passed) | 144 tokens | 0.30s
+llama | setup A | run 10 | task 268 -> FAIL: find_star_num(3) returned 14, expected 37 (0/3 tests passed) | 198 tokens | 1.06s
+llama | setup A | run 10 | task 283 -> FAIL: validate(51241) returned True, expected False (2/3 tests passed) | 157 tokens | 0.37s
+llama | setup A | run 10 | task 252 -> PASS | 178 tokens | 0.61s
+llama | setup A | run 10 | task 464 -> FAIL: check_value({'Cierra Vega': 12, 'Alden Cantrell': 12, 'Kierra Gentry': 12, 'Pierre Cox': 12},12) returned False, expected True (2/3 tests passed) | 247 tokens | 0.44s
+llama setup A run 10 pass rate: 48/100
+Log saved to: logs/llama_setupA_run10.json
+Simple log saved to: logs/simple/llama_setupA_run10.json
+Loaded meta-llama/Llama-3.2-1B-Instruct
+llama | setup B | run 10 | task 309 -> PASS | 830 tokens | 4.17s
+llama | setup B | run 10 | task 77 -> FAIL: is_Diff(1212112) returned False, expected True (2/3 tests passed) | 913 tokens | 4.97s
+llama | setup B | run 10 | task 460 -> PASS | 918 tokens | 3.88s
+llama | setup B | run 10 | task 395 -> PASS | 902 tokens | 4.60s
+llama | setup B | run 10 | task 168 -> FAIL: frequency([1,2,3], 4) crashed with KeyError: 4 (2/3 tests passed) | 922 tokens | 4.28s
+llama | setup B | run 10 | task 447 -> FAIL: cube_nums([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) returned [1, 8, 27, 64, 125, 216, 343, 729, 1000], expected [1, 8, 27, 64, 125, 216, 343, 512, 729, 1000] (2/3 tests passed) | 1106 tokens | 5.83s
+llama | setup B | run 10 | task 473 -> FAIL: tuple_intersection([(3, 4), (5, 6), (9, 10), (4, 5)] , [(5, 4), (3, 4), (6, 5), (9, 11)]) returned {(3, 4)}, expected {(4, 5), (5, 6), (3, 4)} (0/3 tests passed) | 1663 tokens | 10.64s
+llama | setup B | run 10 | task 16 -> FAIL: text_lowercase_underscore("aab_cbbbc") returned False, expected True (2/3 tests passed) | 861 tokens | 4.02s
+llama | setup B | run 10 | task 430 -> FAIL: parabola_directrix(5,3,2) crashed with TypeError: parabola_directrix() missing 1 required positional argument: 'y2' (0/3 tests passed) | 1107 tokens | 7.28s
+llama | setup B | run 10 | task 91 -> FAIL: find_substring(["red", "black", "white", "green", "orange"],"ack") returned False, expected True (1/3 tests passed) | 990 tokens | 4.91s
+llama | setup B | run 10 | task 165 -> FAIL: count_char_position("xbcefg") returned 6, expected 2 (0/3 tests passed) | 1099 tokens | 6.98s
+llama | setup B | run 10 | task 104 -> PASS | 1237 tokens | 6.60s
+llama | setup B | run 10 | task 99 -> PASS | 1010 tokens | 6.07s
+llama | setup B | run 10 | task 135 -> FAIL: hexagonal_num(10) returned 145, expected 190 (0/3 tests passed) | 963 tokens | 5.81s
+llama | setup B | run 10 | task 399 -> PASS | 1273 tokens | 7.60s
+llama | setup B | run 10 | task 164 -> FAIL: are_equivalent(23, 47) returned False, expected True (2/3 tests passed) | 1024 tokens | 6.27s
+llama | setup B | run 10 | task 119 -> FAIL: search([1,1,2,2,3]) gave the wrong result (0/3 tests passed) | 1200 tokens | 7.99s
+llama | setup B | run 10 | task 141 -> FAIL: pancake_sort([15, 79, 25, 38, 69]) returned [15, 69, 25, 38], expected [15, 25, 38, 69, 79] (0/3 tests passed) | 1253 tokens | 7.87s
+llama | setup B | run 10 | task 445 -> FAIL: index_multiplication(((1, 3), (4, 5), (2, 9), (1, 10)),((6, 7), (3, 9), (1, 1), (7, 3)) ) crashed with TypeError: can't multiply sequence by non-int of type 'tuple' (0/3 tests passed) | 1424 tokens | 6.48s
+llama | setup B | run 10 | task 306 -> FAIL: max_sum_increasing_subseq([1, 101, 2, 3, 100, 4, 5 ], 7, 4, 6) crashed with TypeError: max_sum_increasing_subseq() takes 3 positional arguments but 4 were given (0/3 tests passed) | 1313 tokens | 7.47s
+llama | setup B | run 10 | task 446 -> FAIL: count_Occurrence(('a', 'a', 'c', 'b', 'd'),['a', 'b'] ) returned 2, expected 3 (1/3 tests passed) | 1148 tokens | 6.24s
+llama | setup B | run 10 | task 452 -> FAIL: loss_amount(1500,1200) returned -300, expected 0 (0/3 tests passed) | 912 tokens | 4.76s
+llama | setup B | run 10 | task 172 -> FAIL: count_occurance("letstdlenstdporstd") crashed with TypeError: count_occurance() missing 1 required positional argument: 'substring' (0/5 tests passed) | 1144 tokens | 6.86s
+llama | setup B | run 10 | task 408 -> FAIL: k_smallest_pairs([1,3,7],[2,4,6],2) returned [(1, 2), (1, 4), (1, 6), (3, 2), (3, 4), (3, 6), (7, 6)], expected [[1, 2], [1, 4]] (0/3 tests passed) | 1437 tokens | 9.58s
+llama | setup B | run 10 | task 479 -> PASS | 975 tokens | 5.91s
+llama | setup B | run 10 | task 478 -> FAIL: remove_lowercase("PYTHon") crashed with AttributeError: 'int' object has no attribute 'islower' (0/3 tests passed) | 1095 tokens | 7.51s
+llama | setup B | run 10 | task 429 -> FAIL: and_tuples((10, 4, 6, 9), (5, 2, 3, 3)) returned (50, 8, 18, 27), expected (0, 0, 2, 1) (0/3 tests passed) | 1163 tokens | 6.05s
+llama | setup B | run 10 | task 242 -> PASS | 812 tokens | 3.77s
+llama | setup B | run 10 | task 103 -> FAIL: eulerian_num(3, 1) returned 0, expected 4 (0/3 tests passed) | 1082 tokens | 7.13s
+llama | setup B | run 10 | task 468 -> FAIL: max_product([3, 100, 4, 5, 150, 6]) returned 13500000000, expected 3000 (0/3 tests passed) | 1151 tokens | 6.79s
+llama | setup B | run 10 | task 269 -> PASS | 837 tokens | 4.28s
+llama | setup B | run 10 | task 264 -> FAIL: dog_age(12) returned 84, expected 61 (0/3 tests passed) | 853 tokens | 4.45s
+llama | setup B | run 10 | task 404 -> PASS | 932 tokens | 5.35s
+llama | setup B | run 10 | task 232 -> PASS | 1200 tokens | 5.51s
+llama | setup B | run 10 | task 471 -> PASS | 1018 tokens | 5.66s
+llama | setup B | run 10 | task 475 -> FAIL: sort_counter({'Math':81, 'Physics':83, 'Chemistry':87}) returned {'Math': 81, 'Physics': 83, 'Chemistry': 87}, expected [('Chemistry', 87), ('Physics', 83), ('Math', 81)] (0/3 tests passed) | 1200 tokens | 6.62s
+llama | setup B | run 10 | task 129 -> FAIL: no function named 'magic_square_test'; the model wrote ['is_magic_square'] | 1253 tokens | 7.30s
+llama | setup B | run 10 | task 444 -> FAIL: trim_tuple([(5, 3, 2, 1, 4), (3, 4, 9, 2, 1),(9, 1, 2, 3, 5), (4, 8, 2, 1, 7)], 2) returned [], expected '[(2,), (9,), (2,), (2,)]' (0/3 tests passed) | 1568 tokens | 7.66s
+llama | setup B | run 10 | task 171 -> FAIL: perimeter_pentagon(5) returned 12, expected 25 (0/3 tests passed) | 888 tokens | 4.81s
+llama | setup B | run 10 | task 409 -> FAIL: min_product_tuple([(2, 7), (2, 6), (1, 8), (4, 9)] ) returned 2, expected 8 (0/3 tests passed) | 1072 tokens | 5.72s
+llama | setup B | run 10 | task 228 -> FAIL: all_Bits_Set_In_The_Given_Range(4,1,2) returned False, expected True (1/3 tests passed) | 1118 tokens | 6.84s
+llama | setup B | run 10 | task 108 -> FAIL: code is not valid Python: SyntaxError: unexpected EOF while parsing (<string>, line 33) - the reply was cut off at the token limit | 1974 tokens | 10.68s
+llama | setup B | run 10 | task 249 -> PASS | 1168 tokens | 5.85s
+llama | setup B | run 10 | task 265 -> FAIL: list_split(['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n'],3) returned [['a', 'b', 'c'], ['d', 'e', 'f'], ['g', 'h', 'i'], ['j', 'k', 'l'], ['m', 'n']], expected [['a', 'd', 'g', 'j', 'm'], ['b', 'e', 'h', 'k', 'n'], ['c', 'f', 'i', 'l']] (0/3 tests passed) | 1529 tokens | 8.74s
+llama | setup B | run 10 | task 160 -> FAIL: find_solution(2, 3, 7) returned None, expected (2, 1) (1/3 tests passed) | 1145 tokens | 7.32s
+llama | setup B | run 10 | task 280 -> PASS | 1244 tokens | 6.82s
+llama | setup B | run 10 | task 20 -> FAIL: is_woodall(383) crashed with RecursionError: maximum recursion depth exceeded in comparison (0/3 tests passed) | 840 tokens | 4.21s
+llama | setup B | run 10 | task 227 -> FAIL: min_of_three(19,15,18) returned 18, expected 15 (2/3 tests passed) | 858 tokens | 4.19s
+llama | setup B | run 10 | task 398 -> FAIL: sum_of_digits([10,2,56]) returned [1, 2, 11], expected 14 (0/3 tests passed) | 1086 tokens | 6.83s
+llama | setup B | run 10 | task 224 -> PASS | 859 tokens | 4.41s
+llama | setup B | run 10 | task 463 -> FAIL: max_subarray_product([1, -2, -3, 0, 7, -8, -2]) returned 16, expected 112 (0/3 tests passed) | 1299 tokens | 9.13s
+llama | setup B | run 10 | task 476 -> PASS | 581 tokens | 1.99s
+llama | setup B | run 10 | task 235 -> FAIL: even_bit_set_number(10) returned 11, expected 10 (0/3 tests passed) | 963 tokens | 5.65s
+llama | setup B | run 10 | task 74 -> FAIL: is_samepatterns(["red","green","green"], ["a", "b", "b"]) returned False, expected True (2/3 tests passed) | 987 tokens | 5.12s
+llama | setup B | run 10 | task 143 -> FAIL: find_lists(([1, 2, 3, 4], [5, 6, 7, 8])) gave the wrong result (0/3 tests passed) | 1066 tokens | 5.55s
+llama | setup B | run 10 | task 259 -> FAIL: maximize_elements(((1, 3), (4, 5), (2, 9), (1, 10)), ((6, 7), (3, 9), (1, 1), (7, 3))) returned ((4, 5), (2, 9), (1, 10), (1, 3), (7, 3), (6, 7), (3, 9), (1, 1)), expected ((6, 7), (4, 9), (2, 9), (7, 10)) (0/3 tests passed) | 1336 tokens | 5.63s
+llama | setup B | run 10 | task 461 -> FAIL: upper_ctr('PYthon') returned 2, expected 1 (1/3 tests passed) | 887 tokens | 4.67s
+llama | setup B | run 10 | task 272 -> PASS | 1325 tokens | 7.78s
+llama | setup B | run 10 | task 432 -> FAIL: median_trapezium(15,25,35) returned 25.0, expected 20 (0/3 tests passed) | 900 tokens | 4.43s
+llama | setup B | run 10 | task 453 -> PASS | 1039 tokens | 6.76s
+llama | setup B | run 10 | task 401 -> FAIL: add_nested_tuples(((1, 3), (4, 5), (2, 9), (1, 10)), ((6, 7), (3, 9), (1, 1), (7, 3))) returned ((4, 4), (9, 9), (11, 11), (11, 11), (13, 13), (12, 12), (2, 2), (10, 10)), expected ((7, 10), (7, 14), (3, 10), (8, 13)) (0/3 tests passed) | 1671 tokens | 9.97s
+llama | setup B | run 10 | task 278 -> PASS | 963 tokens | 4.24s
+llama | setup B | run 10 | task 90 -> PASS | 903 tokens | 4.61s
+llama | setup B | run 10 | task 462 -> FAIL: code is not valid Python: SyntaxError: EOL while scanning string literal (<string>, line 12) - the reply was cut off at the token limit | 2912 tokens | 10.71s
+llama | setup B | run 10 | task 413 -> FAIL: extract_nth_element([('Greyson Fulton', 98, 99), ('Brady Kent', 97, 96), ('Wyatt Knott', 91, 94), ('Beau Turnbull', 94, 98)] ,0) gave the wrong result (0/3 tests passed) | 1460 tokens | 7.99s
+llama | setup B | run 10 | task 293 -> PASS | 978 tokens | 5.52s
+llama | setup B | run 10 | task 256 -> PASS | 1003 tokens | 5.88s
+llama | setup B | run 10 | task 222 -> PASS | 1062 tokens | 6.18s
+llama | setup B | run 10 | task 69 -> FAIL: is_sublist([2,4,3,5,7],[3,7]) returned True, expected False (2/3 tests passed) | 1149 tokens | 7.47s
+llama | setup B | run 10 | task 474 -> PASS | 861 tokens | 4.17s
+llama | setup B | run 10 | task 441 -> PASS | 923 tokens | 5.28s
+llama | setup B | run 10 | task 86 -> PASS | 940 tokens | 5.41s
+llama | setup B | run 10 | task 56 -> FAIL: check(73) returned False, expected True (2/3 tests passed) | 838 tokens | 4.13s
+llama | setup B | run 10 | task 287 -> FAIL: square_Sum(2) returned 0, expected 20 (0/3 tests passed) | 998 tokens | 6.00s
+llama | setup B | run 10 | task 292 -> FAIL: find(10,3) returned 0, expected 3 (0/3 tests passed) | 876 tokens | 4.41s
+llama | setup B | run 10 | task 75 -> FAIL: find_tuples([(6, 24, 12), (7, 9, 6), (12, 18, 21)], 6) crashed with TypeError: 'int' object is not iterable (0/3 tests passed) | 1354 tokens | 8.34s
+llama | setup B | run 10 | task 282 -> PASS | 1027 tokens | 6.01s
+llama | setup B | run 10 | task 82 -> PASS | 1035 tokens | 5.65s
+llama | setup B | run 10 | task 448 -> FAIL: cal_sum(9) returned 62, expected 49 (0/3 tests passed) | 1010 tokens | 6.49s
+llama | setup B | run 10 | task 140 -> PASS | 1350 tokens | 7.82s
+llama | setup B | run 10 | task 392 -> FAIL: get_max_sum(60) crashed with RecursionError: maximum recursion depth exceeded in comparison (0/3 tests passed) | 968 tokens | 4.93s
+llama | setup B | run 10 | task 295 -> FAIL: sum_div(8) returned 15, expected 7 (0/3 tests passed) | 936 tokens | 5.84s
+llama | setup B | run 10 | task 284 -> PASS | 919 tokens | 4.18s
+llama | setup B | run 10 | task 57 -> FAIL: find_Max_Num([1,2,3]) returned '', expected 321 (0/3 tests passed) | 1249 tokens | 9.04s
+llama | setup B | run 10 | task 388 -> FAIL: highest_Power_of_2(10) returned 15, expected 8 (0/3 tests passed) | 982 tokens | 5.55s
+llama | setup B | run 10 | task 116 -> FAIL: tuple_to_int((1,2,3)) returned 6, expected 123 (0/3 tests passed) | 957 tokens | 5.42s
+llama | setup B | run 10 | task 299 -> FAIL: max_aggregate([('Juan Whelan',90),('Sabah Colley',88),('Peter Nichols',7),('Juan Whelan',122),('Sabah Colley',84)]) returned (122, 122), expected ('Juan Whelan', 212) (0/3 tests passed) | 1253 tokens | 6.58s
+llama | setup B | run 10 | task 405 -> PASS | 1201 tokens | 6.75s
+llama | setup B | run 10 | task 237 -> FAIL: check_occurences([(3, 1), (1, 3), (2, 5), (5, 2), (6, 3)] ) returned {(3, 1): 1, (1, 3): 1, (2, 5): 1, (5, 2): 1, (6, 3): 1}, expected {(1, 3): 2, (2, 5): 2, (3, 6): 1} (0/3 tests passed) | 1576 tokens | 9.27s
+llama | setup B | run 10 | task 17 -> PASS | 884 tokens | 4.76s
+llama | setup B | run 10 | task 305 -> FAIL: start_withp(["Python PHP", "Java JavaScript", "c c++"]) returned (), expected ('Python', 'PHP') (0/3 tests passed) | 1062 tokens | 6.25s
+llama | setup B | run 10 | task 126 -> FAIL: sum(10,15) crashed with TypeError: 'int' object is not iterable (0/3 tests passed) | 925 tokens | 5.18s
+llama | setup B | run 10 | task 279 -> FAIL: is_num_decagonal(3) returned 38.0, expected 27 (0/3 tests passed) | 884 tokens | 4.70s
+llama | setup B | run 10 | task 267 -> FAIL: square_Sum(2) returned 16.0, expected 10 (0/3 tests passed) | 980 tokens | 5.74s
+llama | setup B | run 10 | task 131 -> FAIL: reverse_vowels("Python") returned 'Pothyn', expected 'Python' (1/3 tests passed) | 1149 tokens | 8.09s
+llama | setup B | run 10 | task 434 -> FAIL: no function named 'text_match_one'; the model wrote ['match_string'] | 850 tokens | 4.20s
+llama | setup B | run 10 | task 268 -> FAIL: find_star_num(3) returned 6, expected 37 (0/3 tests passed) | 927 tokens | 5.33s
+llama | setup B | run 10 | task 283 -> FAIL: validate(51241) returned True, expected False (2/3 tests passed) | 1023 tokens | 6.41s
+llama | setup B | run 10 | task 252 -> PASS | 976 tokens | 5.66s
+llama | setup B | run 10 | task 464 -> PASS | 1053 tokens | 4.45s
+llama setup B run 10 pass rate: 34/100
+Log saved to: logs/llama_setupB_run10.json
+Simple log saved to: logs/simple/llama_setupB_run10.json
+Loaded meta-llama/Llama-3.2-1B-Instruct
+llama | setup C | run 10 | task 309 -> FAIL: maximum(-1,-2) crashed with ValueError: Both inputs must be non-negative. (2/3 tests passed) | 641 tokens | 3.72s
+llama | setup C | run 10 | task 77 -> PASS | 868 tokens | 4.50s
+llama | setup C | run 10 | task 460 -> PASS | 864 tokens | 4.66s
+llama | setup C | run 10 | task 395 -> PASS | 893 tokens | 5.39s
+llama | setup C | run 10 | task 168 -> FAIL: frequency([1,2,3], 4) returned 3, expected 0 (0/3 tests passed) | 1102 tokens | 6.94s
+llama | setup C | run 10 | task 447 -> PASS | 1182 tokens | 7.37s
+llama | setup C | run 10 | task 473 -> FAIL: tuple_intersection([(3, 4), (5, 6), (9, 10), (4, 5)] , [(5, 4), (3, 4), (6, 5), (9, 11)]) returned (), expected {(4, 5), (5, 6), (3, 4)} (0/3 tests passed) | 1199 tokens | 5.06s
+llama | setup C | run 10 | task 16 -> FAIL: text_lowercase_underscore("aab_cbbbc") returned False, expected True (2/3 tests passed) | 990 tokens | 6.36s
+llama | setup C | run 10 | task 430 -> FAIL: parabola_directrix(5,3,2) returned 'x = -0.625', expected -198 (0/3 tests passed) | 1051 tokens | 6.68s
+llama | setup C | run 10 | task 91 -> PASS | 1158 tokens | 7.55s
+llama | setup C | run 10 | task 165 -> FAIL: count_char_position("xbcefg") crashed with TypeError: count_char_position() missing 2 required positional arguments: 'char_set' and 'position_set' (0/3 tests passed) | 1150 tokens | 7.90s
+llama | setup C | run 10 | task 104 -> FAIL: sort_sublists((["green", "orange"], ["black", "white"], ["white", "black", "orange"])) returned ['green orange', 'black white', 'black orange white'], expected [['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white']] (0/3 tests passed) | 1077 tokens | 5.22s
+llama | setup C | run 10 | task 99 -> PASS | 967 tokens | 5.65s
+llama | setup C | run 10 | task 135 -> FAIL: hexagonal_num(10) returned 145, expected 190 (0/3 tests passed) | 906 tokens | 5.36s
+llama | setup C | run 10 | task 399 -> FAIL: bitwise_xor((10, 4, 6, 9), (5, 2, 3, 3)) returned (1, 7), expected (15, 6, 5, 10) (0/3 tests passed) | 1253 tokens | 7.70s
+llama | setup C | run 10 | task 164 -> FAIL: are_equivalent(23, 47) returned False, expected True (2/3 tests passed) | 911 tokens | 6.31s
+llama | setup C | run 10 | task 119 -> FAIL: search([1,1,2,2,3]) returned 1, expected 3 (1/3 tests passed) | 984 tokens | 5.40s
+llama | setup C | run 10 | task 141 -> FAIL: pancake_sort([15, 79, 25, 38, 69]) returned [15], expected [15, 25, 38, 69, 79] (0/3 tests passed) | 1180 tokens | 7.83s
+llama | setup C | run 10 | task 445 -> FAIL: index_multiplication(((1, 3), (4, 5), (2, 9), (1, 10)),((6, 7), (3, 9), (1, 1), (7, 3)) ) crashed with TypeError: can't multiply sequence by non-int of type 'tuple' (0/3 tests passed) | 1478 tokens | 7.41s
+llama | setup C | run 10 | task 306 -> FAIL: max_sum_increasing_subseq([1, 101, 2, 3, 100, 4, 5 ], 7, 4, 6) crashed with TypeError: max_sum_increasing_subseq() takes 3 positional arguments but 4 were given (0/3 tests passed) | 1387 tokens | 8.69s
+llama | setup C | run 10 | task 446 -> FAIL: no function named 'count_Occurrence'; the model wrote ['count_occurrence'] | 947 tokens | 5.12s
+llama | setup C | run 10 | task 452 -> FAIL: loss_amount(1500,1200) returned 1200, expected 0 (0/3 tests passed) | 714 tokens | 3.89s
+llama | setup C | run 10 | task 172 -> FAIL: count_occurance("letstdlenstdporstd") returned 0, expected 3 (1/5 tests passed) | 870 tokens | 4.48s
+llama | setup C | run 10 | task 408 -> FAIL: k_smallest_pairs([1,3,7],[2,4,6],2) returned [(1, 4), (1, 6)], expected [[1, 2], [1, 4]] (0/3 tests passed) | 1377 tokens | 8.90s
+llama | setup C | run 10 | task 479 -> PASS | 804 tokens | 4.68s
+llama | setup C | run 10 | task 478 -> PASS | 828 tokens | 4.85s
+llama | setup C | run 10 | task 429 -> FAIL: and_tuples((10, 4, 6, 9), (5, 2, 3, 3)) returned (50, 50, 8, 8, 18, 18, 27, 27), expected (0, 0, 2, 1) (0/3 tests passed) | 1065 tokens | 5.89s
+llama | setup C | run 10 | task 242 -> PASS | 738 tokens | 4.26s
+llama | setup C | run 10 | task 103 -> FAIL: eulerian_num(3, 1) returned 0, expected 4 (0/3 tests passed) | 1001 tokens | 6.19s
+llama | setup C | run 10 | task 468 -> FAIL: max_product([3, 100, 4, 5, 150, 6]) returned 5400000, expected 3000 (1/3 tests passed) | 1216 tokens | 7.86s
+llama | setup C | run 10 | task 269 -> PASS | 766 tokens | 4.51s
+llama | setup C | run 10 | task 264 -> FAIL: dog_age(12) returned 13, expected 61 (0/3 tests passed) | 899 tokens | 5.21s
+llama | setup C | run 10 | task 404 -> PASS | 629 tokens | 3.28s
+llama | setup C | run 10 | task 232 -> FAIL: no function named 'larg_nnum'; the model wrote ['largest_n'] | 1187 tokens | 6.65s
+llama | setup C | run 10 | task 471 -> PASS | 999 tokens | 5.53s
+llama | setup C | run 10 | task 475 -> FAIL: sort_counter({'Math':81, 'Physics':83, 'Chemistry':87}) returned [('Math', 81), ('Physics', 83), ('Chemistry', 87)], expected [('Chemistry', 87), ('Physics', 83), ('Math', 81)] (0/3 tests passed) | 1037 tokens | 5.08s
+llama | setup C | run 10 | task 129 -> FAIL: no function named 'magic_square_test'; the model wrote ['is_magic_square'] | 1351 tokens | 8.88s
+llama | setup C | run 10 | task 444 -> FAIL: no function named 'trim_tuple'; the model wrote ['trim_tuples'] | 1624 tokens | 9.03s
+llama | setup C | run 10 | task 171 -> PASS | 818 tokens | 4.50s
+llama | setup C | run 10 | task 409 -> FAIL: min_product_tuple([(2, 7), (2, 6), (1, 8), (4, 9)] ) returned 96, expected 8 (0/3 tests passed) | 1182 tokens | 7.37s
+llama | setup C | run 10 | task 228 -> FAIL: all_Bits_Set_In_The_Given_Range(39,4,6) returned True, expected False (2/3 tests passed) | 1103 tokens | 6.74s
+llama | setup C | run 10 | task 108 -> PASS | 1948 tokens | 10.49s
+llama | setup C | run 10 | task 249 -> FAIL: intersection_array([1, 2, 3, 5, 7, 8, 9, 10],[1, 2, 4, 8, 9]) crashed with ValueError: Both input arrays must be non-null and of the same length. (0/3 tests passed) | 1148 tokens | 6.09s
+llama | setup C | run 10 | task 265 -> FAIL: list_split(['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n'],3) returned [['a', 'b', 'c'], ['d', 'e', 'f'], ['g', 'h', 'i'], ['j', 'k', 'l']], expected [['a', 'd', 'g', 'j', 'm'], ['b', 'e', 'h', 'k', 'n'], ['c', 'f', 'i', 'l']] (0/3 tests passed) | 1600 tokens | 9.81s
+llama | setup C | run 10 | task 160 -> FAIL: find_solution(1, 13, 17) returned (1, 1), expected (4, 1) (2/3 tests passed) | 1187 tokens | 8.02s
+llama | setup C | run 10 | task 280 -> PASS | 1352 tokens | 8.43s
+llama | setup C | run 10 | task 20 -> FAIL: is_woodall(254) returned True, expected False (1/3 tests passed) | 962 tokens | 6.05s
+llama | setup C | run 10 | task 227 -> PASS | 950 tokens | 5.59s
+llama | setup C | run 10 | task 398 -> FAIL: sum_of_digits([10,2,56]) returned [1, 2, 11], expected 14 (0/3 tests passed) | 1186 tokens | 8.35s
+llama | setup C | run 10 | task 224 -> PASS | 992 tokens | 5.89s
+llama | setup C | run 10 | task 463 -> PASS | 1119 tokens | 6.75s
+llama | setup C | run 10 | task 476 -> PASS | 984 tokens | 6.18s
+llama | setup C | run 10 | task 235 -> FAIL: even_bit_set_number(20) returned 0, expected 30 (1/3 tests passed) | 932 tokens | 5.70s
+llama | setup C | run 10 | task 74 -> FAIL: no function named 'is_samepatterns'; the model wrote ['is_same_patterns'] | 970 tokens | 5.87s
+llama | setup C | run 10 | task 143 -> FAIL: find_lists(([9, 8, 7, 6, 5, 4, 3, 2, 1])) returned 0, expected 1 (2/3 tests passed) | 1206 tokens | 7.78s
+llama | setup C | run 10 | task 259 -> FAIL: maximize_elements(((1, 3), (4, 5), (2, 9), (1, 10)), ((6, 7), (3, 9), (1, 1), (7, 3))) crashed with IndexError: tuple index out of range (0/3 tests passed) | 1328 tokens | 5.68s
+llama | setup C | run 10 | task 461 -> FAIL: upper_ctr('PYthon') returned 2, expected 1 (1/3 tests passed) | 964 tokens | 5.92s
+llama | setup C | run 10 | task 272 -> PASS | 1198 tokens | 6.68s
+llama | setup C | run 10 | task 432 -> FAIL: median_trapezium(15,25,35) returned 25, expected 20 (0/3 tests passed) | 960 tokens | 5.44s
+llama | setup C | run 10 | task 453 -> FAIL: sumofFactors(18) returned 28, expected 26 (0/3 tests passed) | 1120 tokens | 8.06s
+llama | setup C | run 10 | task 401 -> FAIL: add_nested_tuples(((1, 3), (4, 5), (2, 9), (1, 10)), ((6, 7), (3, 9), (1, 1), (7, 3))) returned (4, 9, 1, 1), expected ((7, 10), (7, 14), (3, 10), (8, 13)) (0/3 tests passed) | 1610 tokens | 9.32s
+llama | setup C | run 10 | task 278 -> FAIL: count_first_elements((1, 5, 7, (4, 6), 10) ) crashed with TypeError: '<' not supported between instances of 'int' and 'NoneType' (0/3 tests passed) | 1214 tokens | 8.16s
+llama | setup C | run 10 | task 90 -> PASS | 1032 tokens | 6.59s
+llama | setup C | run 10 | task 462 -> FAIL: code is not valid Python: SyntaxError: EOL while scanning string literal (<string>, line 37) - the reply was cut off at the token limit | 2902 tokens | 10.77s
+llama | setup C | run 10 | task 413 -> FAIL: extract_nth_element([('Greyson Fulton', 98, 99), ('Brady Kent', 97, 96), ('Wyatt Knott', 91, 94), ('Beau Turnbull', 94, 98)] ,0) returned ('Beau Turnbull', 94, 98), expected ['Greyson Fulton', 'Brady Kent', 'Wyatt Knott', 'Beau Turnbull'] (0/3 tests passed) | 1303 tokens | 6.85s
+llama | setup C | run 10 | task 293 -> PASS | 1040 tokens | 7.21s
+llama | setup C | run 10 | task 256 -> FAIL: no function named 'count_Primes_nums'; the model wrote ['count_primes_nums'] | 1103 tokens | 7.45s
+llama | setup C | run 10 | task 222 -> FAIL: check_type((5, 6, 7, 3, 5, 6) ) crashed with TypeError: check_type() missing 1 required positional argument: 'data_type' (0/3 tests passed) | 934 tokens | 5.64s
+llama | setup C | run 10 | task 69 -> FAIL: is_sublist([2,4,3,5,7],[3,7]) returned True, expected False (2/3 tests passed) | 1031 tokens | 6.60s
+llama | setup C | run 10 | task 474 -> PASS | 912 tokens | 6.02s
+llama | setup C | run 10 | task 441 -> PASS | 889 tokens | 5.49s
+llama | setup C | run 10 | task 86 -> FAIL: centered_hexagonal_number(10) returned 568, expected 271 (1/3 tests passed) | 1012 tokens | 6.58s
+llama | setup C | run 10 | task 56 -> FAIL: check(73) returned False, expected True (2/3 tests passed) | 987 tokens | 6.38s
+llama | setup C | run 10 | task 287 -> FAIL: square_Sum(2) returned 5, expected 20 (0/3 tests passed) | 841 tokens | 4.91s
+llama | setup C | run 10 | task 292 -> PASS | 919 tokens | 5.19s
+llama | setup C | run 10 | task 75 -> PASS | 1320 tokens | 8.05s
+llama | setup C | run 10 | task 282 -> PASS | 998 tokens | 6.39s
+llama | setup C | run 10 | task 82 -> PASS | 1094 tokens | 6.66s
+llama | setup C | run 10 | task 448 -> FAIL: cal_sum(9) returned 6, expected 49 (0/3 tests passed) | 1101 tokens | 7.96s
+llama | setup C | run 10 | task 140 -> FAIL: set(extract_singly([(3, 4, 5), (4, 5, 7), (1, 4)])) crashed with TypeError: Input must be a list of lists (0/3 tests passed) | 1164 tokens | 6.21s
+llama | setup C | run 10 | task 392 -> FAIL: get_max_sum(60) crashed with RecursionError: maximum recursion depth exceeded in comparison (0/3 tests passed) | 1207 tokens | 8.44s
+llama | setup C | run 10 | task 295 -> FAIL: sum_div(8) returned 15, expected 7 (0/3 tests passed) | 839 tokens | 4.90s
+llama | setup C | run 10 | task 284 -> FAIL: check_element(["green", "green", "green", "green"],'green') returned False, expected True (2/3 tests passed) | 1069 tokens | 6.45s
+llama | setup C | run 10 | task 57 -> FAIL: find_Max_Num([1,2,3]) returned '321123', expected 321 (0/3 tests passed) | 1114 tokens | 7.36s
+llama | setup C | run 10 | task 388 -> PASS | 897 tokens | 5.66s
+llama | setup C | run 10 | task 116 -> PASS | 987 tokens | 6.02s
+llama | setup C | run 10 | task 299 -> FAIL: max_aggregate([('Juan Whelan',90),('Sabah Colley',88),('Peter Nichols',7),('Juan Whelan',122),('Sabah Colley',84)]) returned 122, expected ('Juan Whelan', 212) (0/3 tests passed) | 1277 tokens | 7.77s
+llama | setup C | run 10 | task 405 -> FAIL: check_tuplex(("w", 3, "r", "e", "s", "o", "u", "r", "c","e"),3) crashed with TypeError: The second argument must be a string. (2/3 tests passed) | 1102 tokens | 6.49s
+llama | setup C | run 10 | task 237 -> FAIL: check_occurences([(3, 1), (1, 3), (2, 5), (5, 2), (6, 3)] ) returned {(3, 1): 1, (1, 3): 1, (2, 5): 1, (5, 2): 1, (6, 3): 1}, expected {(1, 3): 2, (2, 5): 2, (3, 6): 1} (0/3 tests passed) | 1550 tokens | 9.32s
+llama | setup C | run 10 | task 17 -> PASS | 716 tokens | 3.96s
+llama | setup C | run 10 | task 305 -> FAIL: start_withp(["Python PHP", "Java JavaScript", "c c++"]) returned [], expected ('Python', 'PHP') (0/3 tests passed) | 1019 tokens | 6.11s
+llama | setup C | run 10 | task 126 -> FAIL: sum(10,15) crashed with TypeError: 'int' object is not iterable (0/3 tests passed) | 1000 tokens | 6.73s
+llama | setup C | run 10 | task 279 -> FAIL: is_num_decagonal(3) returned False, expected 27 (0/3 tests passed) | 840 tokens | 5.64s
+llama | setup C | run 10 | task 267 -> FAIL: square_Sum(2) returned 5, expected 10 (0/3 tests passed) | 941 tokens | 5.57s
+llama | setup C | run 10 | task 131 -> FAIL: reverse_vowels("Python") crashed with TypeError: reverse_vowels() missing 1 required positional argument: 'result' (0/3 tests passed) | 1123 tokens | 7.85s
+llama | setup C | run 10 | task 434 -> PASS | 827 tokens | 5.66s
+llama | setup C | run 10 | task 268 -> FAIL: find_star_num(3) returned 6, expected 37 (0/3 tests passed) | 1069 tokens | 7.45s
+llama | setup C | run 10 | task 283 -> FAIL: validate(1234) crashed with TypeError: '>' not supported between instances of 'int' and 'str' (0/3 tests passed) | 866 tokens | 5.78s
+llama | setup C | run 10 | task 252 -> FAIL: convert(1) crashed with ValueError: Input must be a complex number (0/3 tests passed) | 978 tokens | 5.77s
+llama | setup C | run 10 | task 464 -> FAIL: check_value({'Cierra Vega': 12, 'Alden Cantrell': 12, 'Kierra Gentry': 12, 'Pierre Cox': 12},10) returned True, expected False (1/3 tests passed) | 1109 tokens | 6.37s
+llama setup C run 10 pass rate: 32/100
+Log saved to: logs/llama_setupC_run10.json
+Simple log saved to: logs/simple/llama_setupC_run10.json

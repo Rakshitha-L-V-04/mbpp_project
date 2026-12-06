@@ -1,0 +1,162 @@
+[
+  {
+    "task_id": 309,
+    "function": "maximum",
+    "result": "FAIL",
+    "tests_passed": "2/3",
+    "failed_test": "assert maximum(-1,-2) == -1",
+    "why": "maximum(-1,-2) crashed with ValueError: Both inputs must be non-negative. (2/3 tests passed)"
+  },
+  {
+    "task_id": 77,
+    "function": "is_Diff",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 460,
+    "function": "Extract",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 395,
+    "function": "first_non_repeating_character",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 168,
+    "function": "frequency",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert frequency([1,2,3], 4) == 0",
+    "why": "frequency([1,2,3], 4) returned 3, expected 0 (0/3 tests passed)"
+  },
+  {
+    "task_id": 447,
+    "function": "cube_nums",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 473,
+    "function": "tuple_intersection",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert tuple_intersection([(3, 4), (5, 6), (9, 10), (4, 5)] , [(5, 4), (3, 4), (6, 5), (9, 11)]) == {(4, 5), (3, 4), (5, 6)}",
+    "why": "tuple_intersection([(3, 4), (5, 6), (9, 10), (4, 5)] , [(5, 4), (3, 4), (6, 5), (9, 11)]) returned (), expected {(4, 5), (5, 6), (3, 4)} (0/3 tests passed)"
+  },
+  {
+    "task_id": 16,
+    "function": "text_lowercase_underscore",
+    "result": "FAIL",
+    "tests_passed": "2/3",
+    "failed_test": "assert text_lowercase_underscore(\"aab_cbbbc\")==(True)",
+    "why": "text_lowercase_underscore(\"aab_cbbbc\") returned False, expected True (2/3 tests passed)"
+  },
+  {
+    "task_id": 430,
+    "function": "parabola_directrix",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert parabola_directrix(5,3,2)==-198",
+    "why": "parabola_directrix(5,3,2) returned 'x = -0.625', expected -198 (0/3 tests passed)"
+  },
+  {
+    "task_id": 91,
+    "function": "find_substring",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert find_substring([\"red\", \"black\", \"white\", \"green\", \"orange\"],\"ack\")==True",
+    "why": "find_substring([\"red\", \"black\", \"white\", \"green\", \"orange\"],\"ack\") returned ['red', 'black', 'white', 'green', 'orange'], expected True (0/3 tests passed)"
+  },
+  {
+    "task_id": 165,
+    "function": "count_char_position",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert count_char_position(\"xbcefg\") == 2",
+    "why": "count_char_position(\"xbcefg\") crashed with TypeError: count_char_position() missing 1 required positional argument: 'position' (0/3 tests passed)"
+  },
+  {
+    "task_id": 104,
+    "function": "sort_sublists",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert sort_sublists(([\"green\", \"orange\"], [\"black\", \"white\"], [\"white\", \"black\", \"orange\"]))==[['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white']]",
+    "why": "sort_sublists(([\"green\", \"orange\"], [\"black\", \"white\"], [\"white\", \"black\", \"orange\"])) returned ['green orange', 'black white', 'black orange white'], expected [['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white']] (0/3 tests passed)"
+  },
+  {
+    "task_id": 99,
+    "function": "decimal_to_binary",
+    "result": "PASS",
+    "tests_passed": "3/3",
+    "failed_test": null,
+    "why": null
+  },
+  {
+    "task_id": 135,
+    "function": "hexagonal_num",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert hexagonal_num(10) == 190",
+    "why": "hexagonal_num(10) returned 145, expected 190 (0/3 tests passed)"
+  },
+  {
+    "task_id": 399,
+    "function": "bitwise_xor",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert bitwise_xor((10, 4, 6, 9), (5, 2, 3, 3)) == (15, 6, 5, 10)",
+    "why": "bitwise_xor((10, 4, 6, 9), (5, 2, 3, 3)) returned ([0, 0, 0, 0], [0, 0, 0, 0]), expected (15, 6, 5, 10) (0/3 tests passed)"
+  },
+  {
+    "task_id": 164,
+    "function": "are_equivalent",
+    "result": "FAIL",
+    "tests_passed": "2/3",
+    "failed_test": "assert are_equivalent(23, 47) == True",
+    "why": "are_equivalent(23, 47) returned False, expected True (2/3 tests passed)"
+  },
+  {
+    "task_id": 119,
+    "function": "search",
+    "result": "FAIL",
+    "tests_passed": "1/3",
+    "failed_test": "assert search([1,1,2,2,3]) == 3",
+    "why": "search([1,1,2,2,3]) returned 1, expected 3 (1/3 tests passed)"
+  },
+  {
+    "task_id": 141,
+    "function": "pancake_sort",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert pancake_sort([15, 79, 25, 38, 69]) == [15, 25, 38, 69, 79]",
+    "why": "pancake_sort([15, 79, 25, 38, 69]) returned [15], expected [15, 25, 38, 69, 79] (0/3 tests passed)"
+  },
+  {
+    "task_id": 445,
+    "function": "index_multiplication",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert index_multiplication(((1, 3), (4, 5), (2, 9), (1, 10)),((6, 7), (3, 9), (1, 1), (7, 3)) ) == ((6, 21), (12, 45), (2, 9), (7, 30))",
+    "why": "index_multiplication(((1, 3), (4, 5), (2, 9), (1, 10)),((6, 7), (3, 9), (1, 1), (7, 3)) ) crashed with TypeError: can't multiply sequence by non-int of type 'tuple' (0/3 tests passed)"
+  },
+  {
+    "task_id": 306,
+    "function": "max_sum_increasing_subseq",
+    "result": "FAIL",
+    "tests_passed": "0/3",
+    "failed_test": "assert max_sum_increasing_subseq([1, 101, 2, 3, 100, 4, 5 ], 7, 4, 6) == 11",
+    "why": "max_sum_increasing_subseq([1, 101, 2, 3, 100, 4, 5 ], 7, 4, 6) crashed with TypeError: max_sum_increasing_subseq() takes 3 positional arguments but 4 were given (0/3 tests passed)"
+  }
+]

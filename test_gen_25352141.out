@@ -1,0 +1,82 @@
+Loaded Qwen/Qwen2.5-Coder-1.5B-Instruct
+```python
+def add_numbers(a, b):
+    """
+    Adds two numbers a and b and returns the result.
+
+    Parameters:
+    a (int/float): The first number.
+    b (int/float): The second number.
+
+    Returns:
+    int/float: The sum of a and b.
+    """
+    return a + b
+```
+
+This function takes two parameters, `a` and `b`, which can be either integers or floats, and returns their sum. The function is straightforward and utilizes Python's built-in addition operator (`+`) to perform the operation.
+---
+model: Qwen/Qwen2.5-Coder-1.5B-Instruct
+prompt tokens: 38
+completion tokens: 121
+seconds: 6.49
+cut off: False
+============================================================
+Loaded meta-llama/Llama-3.2-1B-Instruct
+## Adding Two Numbers in Python
+Here's a simple Python function that takes two numbers as input and returns their sum:
+
+```python
+def add_numbers(num1, num2):
+    """
+    Adds two numbers together.
+
+    Args:
+        num1 (float): The first number to add.
+        num2 (float): The second number to add.
+
+    Returns:
+        float: The sum of num1 and num2.
+    """
+    return num1 + num2
+```
+
+### Example Usage:
+
+```python
+# Add two numbers
+result = add_numbers(5, 10)
+print("The sum of 5 and 10 is:", result)
+```
+
+This will output: `The sum of 5 and 10 is: 15`
+
+You can also use this function with custom input types, for example:
+
+```python
+# Define a function that takes a string and an integer
+def greet_name(name, num):
+    """
+    Prints a greeting message.
+
+    Args:
+        name (str): The person's name.
+        num (int): The person's age.
+
+    Returns:
+        None
+    """
+    print(f"Hello, {name}! You are {num} years old.")
+
+# Add a number to a string
+greet_name("John", 30)
+```
+
+This will output: `Hello, John! You are 30 years old.`
+---
+model: meta-llama/Llama-3.2-1B-Instruct
+prompt tokens: 44
+completion tokens: 283
+seconds: 6.25
+cut off: False
+============================================================
